@@ -1,0 +1,1188 @@
+{{short description|Turkish professional football club}}
+{{About|the men's football branch of Galatasaray|the sports club|Galatasaray S.K. |the women's football branch|Galatasaray S.K. (women's football)}}
+{{Use dmy dates|date=March 2026}}
+{{Infobox football club
+| name = Galatasaray
+| image = Galatasaray S.K. Logo 2026 5-stars.svg
+| image_size = 180px
+| full_name = Galatasaray Spor Kulübü
+| nickname = {{Nowrap|''Aslanlar'' (The Lions)}}<br />{{Nowrap|''Sarı-Kırmızılılar'' (The Yellow-Reds)}}<br />{{Nowrap|''Cimbom''}}<br />{{Nowrap|''Gala''}}
+| founded = {{Start date and age|1905|10|1|df=yes}}<ref name="Galatasaray Nasıl Kuruldu">{{cite web | title = Galatasaray Nasıl Kuruldu | url = https://www.galatasaray.org/s/galatasaray-nasil-kuruldu/13 | website = galatasaray.org | access-date = 23 January 2016 | archive-date = 30 March 2017 | archive-url = https://web.archive.org/web/20170330055044/http://galatasaray.org/s/galatasaray-nasil-kuruldu/13 | url-status = live }}</ref><ref name="İlk Yıllar">{{cite web | title = İlk Yıllar | url = https://www.galatasaray.org/s/ilk-yillar/16 | website = galatasaray.org | access-date = 23 January 2016 | archive-date = 28 May 2022 | archive-url = https://web.archive.org/web/20220528162348/https://www.galatasaray.org/s/ilk-yillar/16 | url-status = live }}</ref>
+| owner_title = President
+| owner = [[Dursun Özbek]]
+| manager_title = Head coach
+| manager = [[Okan Buruk]]
+| league = {{Turkish football updater|Galatasaray}}
+| season = {{Turkish football updater|Galatasaray2}}
+| position = {{Turkish football updater|Galatasaray3}}
+| stadium = [[Rams Park]]
+| capacity = 53,387<ref name="auto">{{Cite web|url=https://www.galatasaray.org/haber/kulup/kulubumuzun-yillik-olagan-genel-kurul-toplantisi-gerceklestirildi/56318|title=Kulübümüzün Yıllık Olağan Genel Kurul Toplantısı gerçekleştirildi |publisher=Galatasaray SK|date=12 October 2024|access-date=12 October 2024}}</ref>
+| coordinates = {{coord|41|06|10|N|28|59|26|E|display=inline}}
+| website = {{Official URL}}
+| current = 2026–27 Galatasaray S.K. season
+| pattern_la1 = _galatasaray2627h
+| pattern_b1 = _galatasaray2627h
+| pattern_ra1 = _galatasaray2627h
+| pattern_sh1 = _galatasaray2627h
+| pattern_so1 = _galatasaray2627hl
+| leftarm1 = 270e8b
+| body1 = 270e8b
+| rightarm1 = 270e8b
+| shorts1 = 270e8b
+| socks1 = 8b0e2c
+| pattern_la2 = _galatasaray2627a
+| pattern_b2 = _galatasaray2627a
+| pattern_ra2 = _galatasaray2627a
+| pattern_sh2 = _galatasaray2627a
+| pattern_so2 = _galatasaray2627al
+| leftarm2 = 000000
+| body2 = 000000
+| rightarm2 = 000000
+| shorts2 = 000000
+| socks2 = 000000
+| pattern_la3 = _galatasaray2627t
+| pattern_b3 = _galatasaray2627t
+| pattern_ra3 = _galatasaray2627t
+| pattern_sh3 = _galatasaray2627t
+| pattern_so3 = _galatasaray2627tl
+| leftarm3 = 2c2c2c
+| body3 = 2c2c2c
+| rightarm3 = 2c2c2c
+| shorts3 = 2c2c2c
+| socks3 = 2c2c2c
+}}
+
+'''Galatasaray Spor Kulübü''' (''Galatasaray Sports Club''), usually referred to as '''Galatasaray''' (recognized as '''Galatasaray A.Ş.''' by [[Turkish Football Federation|TFF]] and [[UEFA]]), is a Turkish professional football club based in [[Istanbul]]. It is the association football branch of the larger [[Galatasaray Sports Club]] of the same name, itself a part of the [[Galatasaray Community|Galatasaray Community Cooperation Committee]] which includes [[Galatasaray High School]], where the football club was founded in 1905, consisting entirely of students. The team plays in dark shades of red and yellow at home, with the shirts split down the middle between the two colours.
+
+Galatasaray is one of three teams to have [[List of unrelegated association football clubs|participated in all seasons]] of the [[Süper Lig]] since 1959, following the dissolution of the [[Istanbul Football League]]. Galatasaray has the most [[Süper Lig]] (26), [[Turkish Cup]] (19) and [[Turkish Super Cup]] (17) titles in Turkey.<ref>{{Cite web |title=Süper Lig Tarihçe Şampiyonluklar Arşiv Gol Krallığı TFF |url=https://www.tff.org/default.aspx?pageID=545 |access-date=2022-05-07 |website=Tff.org |archive-date=25 July 2019 |archive-url=https://web.archive.org/web/20190725114314/http://www.tff.org/default.aspx?pageID=545 |url-status=live }}</ref><ref>{{Cite web |title=Türkiye Kupası Tarihçe ve Arşiv TFF |url=https://www.tff.org/default.aspx?pageID=411 |access-date=2022-05-07 |website=Tff.org }}</ref><ref>{{Cite web |title=Turkcell Süper Kupa Tarihçesi TFF |url=https://www.tff.org/default.aspx?pageID=412 |access-date=2022-05-07 |website=Tff.org }}</ref> Galatasaray is the most successful Turkish club in European competitions. Galatasaray won the [[UEFA Europa League|UEFA Cup]] and [[UEFA Super Cup]] in [[2000 UEFA Super Cup|2000]], becoming the only Turkish team to win a major [[UEFA competitions|UEFA competition]]. In the [[1999–2000 Galatasaray S.K. season|1999–2000]] season, the club achieved the rare feat of completing a treble by winning the Süper Lig, Turkish Cup, and UEFA Cup in a single season. In the [[UEFA Champions League]], Galatasaray has reached the quarter-finals several times and the semi-finals of [[UEFA Cup Winners' Cup|Club Champions Cup]] once. Galatasaray is the only Turkish club to have been ranked first on the [[IFFHS]] World Rankings.<ref>{{cite web |url=http://arsiv.ntvmsnbc.com/news/54333.asp |title=Galatasaray, Ağustos ayının en iyisi |website=arsiv.ntvmsnbc.com |access-date=30 September 2013 |archive-date=2 October 2013 |archive-url=https://web.archive.org/web/20131002174733/http://arsiv.ntvmsnbc.com/news/54333.asp |url-status=live}}</ref> According to IFFHS, Galatasaray is the most successful Turkish club of the 20th century, and the 20th most successful club in Europe.<ref>{{Cite web |url=https://kouvadiarides.wordpress.com/2009/09/10/ |title=10 Σεπτεμβρίου, 2009 |access-date=11 July 2021 |archive-date=11 July 2021 |archive-url=https://web.archive.org/web/20210711100144/https://kouvadiarides.wordpress.com/2009/09/10/ |url-status=live}}</ref><ref>{{Cite web |title=All-time Clubs - Most appearances Stats: UEFA Champions League |url=https://www.uefa.com/uefachampionsleague/history/rankings/teams/appearances/ |access-date=2024-10-16 |website=[[UEFA]] |language=en}}</ref><ref>{{Cite web |title=All-time Clubs - Matches played Stats: UEFA Champions League |url=https://www.uefa.com/uefachampionsleague/history/rankings/teams/matches_played/ |access-date=2024-10-16 |website=[[UEFA]] |language=en}}</ref> As of 2026, they are 2nd in the [[UEFA coefficient]] rankings among Turkish teams.<ref>{{Cite web|url=https://www.uefa.com/nationalassociations/uefarankings/news/0252-0cda38714c0d-0874ab234eb6-1000--how-men-s-club-coefficients-are-calculated/|title=Club coefficients &#124; UEFA rankings|date=30 June 2024|website=UEFA.com|access-date=7 June 2026}}</ref>
+
+Since 2011, the club's stadium has been the 53,387-capacity [[Rams Park]] in the Seyrantepe district of Istanbul. Previously, the club played at the [[Ali Sami Yen Stadium]], as well as a succession of other stadium in Istanbul, which included stadium shares with [[Beşiktaş J.K.|Beşiktaş]] and [[Fenerbahçe S.K. (football)|Fenerbahçe]] at the [[Taksim Stadium]] and [[BJK İnönü Stadium|İnönü Stadium]].
+
+The club has a long-standing rivalry with other Istanbul teams, namely Beşiktaş and Fenerbahçe. The derby between Galatasaray and Fenerbahçe is dubbed the ''[[Kıtalar Arası Derbi]]'' ({{langx|en|link=no|Intercontinental Derby}}) due to the location of their stadiums on the European (Galatasaray) and Asian (Fenerbahçe) sides of the [[Bosphorus]] [[strait]].
+
+==History==
+{{Main|History of Galatasaray S.K.}}
+
+[[File:Founder Ali Sami Yen.jpg|thumb|[[Ali Sami Yen]], founder of the club]]
+[[File:GS Kuruculari.jpg|thumb|The first recorded photo of Galatasaray (1905)]]
+
+Galatasaray SK was founded in October 1905 (the exact day is disputed, but is traditionally accepted as "30 October 1905" according to the [[Gregorian calendar]]) by [[Ali Sami Yen]] and other students of [[Galatasaray High School]] (a high school in [[Istanbul]] which was established in 1481) as a [[Association football|football]] club. Ali Sami Yen became Galatasaray SK's first president and was given the club's membership number "1". The team's first match was against [[Cadi-Keuy FC]] and Galatasaray won this match with a score of 2–0.<ref>{{cite news|url=http://www.galatasaray.org/English/Corporate/history/detail.asp?pid=2422&haberid=289785 |title=First match and foundation |publisher=Galatasaray.org |date=17 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20080410115620/http://www.galatasaray.org/English/Corporate/history/detail.asp?pid=2422&haberid=289785 |archive-date=10 April 2008 }}</ref> There were discussions about the club's name, in which some suggested ''Gloria'' (victory) and others ''Audace'' (courage), but it was decided that its name would be Galatasaray.<ref>{{cite news|url=http://www.cimbom.org/general/founded.html |title=How Galatasaray Founded |publisher=Galatasaray.org |date=23 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20080509054111/http://www.cimbom.org/general/founded.html |archive-date=9 May 2008 }}</ref>
+
+In addition to [[Ali Sami Yen]] (Club member No. 1), who was the driving force behind the club's foundation, Asim Tevfik Sonumut (2), [[Emin Bülent Serdaroğlu]] (3), [[Celal İbrahim]] (4), [[Boris Nikolov (footballer)|Boris Nikolov]] (5), [[Milija and Pavle Bakić|Milo Bakić]] (6), [[Milija and Pavle Bakić|Pavle Bakić]] (7), [[Bekir Sıtkı Bircan]] (8), Tahsin Nihat (9), Reşat Şirvanizade (10), Hüseyin Hüsnü (11), Refik Cevdet Kalpakçıoğlu (12) and [[Abidin Daver]] (13)<ref>{{cite news| url = http://gayin-sin.net/2009/01/02/ilk-nefes-ii/| title = Founding members| publisher = Gayin-Sin.net| date = 2009-10-02| access-date = 2011-03-08| archive-url = https://web.archive.org/web/20110723133225/http://gayin-sin.net/2009/01/02/ilk-nefes-ii/| archive-date = 2011-07-23| url-status = usurped}}</ref> were also involved in the decision to organize such a club.
+
+{{Rquote|left|Our aim is to play together, like the Englishmen, to have a colour and a name, and to beat the non-Turkish teams.|[[Ali Sami Yen]]}}
+
+The name Galatasaray itself comes from that of Galatasaray High School, which in turn takes its name from Galata Sarayı Enderûn-u Hümâyûn (Galata Palace Imperial School), the name of the original school founded on the site in 1481, and which in turn took its name from the nearby medieval [[Republic of Genoa|Genoese]] [[citadel]] of [[Galata]] (the modern quarter of [[Karaköy]]) in the [[Beyoğlu]] (Pera) district of Istanbul. Galatasaray literally means "Galata palace".
+
+According to researcher Cem Atabeyoğlu, Galatasaray took its name from one of its first matches. In that match, Galatasaray won 2–0 over a local [[Greece|Greek]] club, and the spectators called them "''Galata Sarayı efendileri''" (English: "Gentlemen of Galata Palace"), and, after this incident, they adopted that name and started to call their club "Galata Sarayı". In 1905, during the era of the [[Ottoman Empire]], there were no laws for associations so the club could not be registered officially, but, after the 1912 Law of Association, the club registered legally.<ref name="hist1">{{cite news|url=http://www.galatasaray.org/English/Corporate/history/detail.asp?pid=2422&haberid=289786 |title=History of founding from official site |publisher=Galatasaray.org |date=22 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20080410115625/http://www.galatasaray.org/English/Corporate/history/detail.asp?pid=2422&haberid=289786 |archive-date=10 April 2008 }}</ref>
+
+Since there weren't any other Turkish teams, Galatasaray joined the Istanbul League that was consisting of English and Greek teams in the season of 1905–1906. With their first championship title they won in 1908–1909, they heralded the beginning of Turkish football history.<ref>{{cite news| url = http://www.tff.org/default.aspx?pageID=497| title = History of Turkish football| publisher = Tff.org| date = 21 November 2007| access-date = 14 July 2009| archive-date = 13 September 2012| archive-url = https://web.archive.org/web/20120913011438/http://www.tff.org/default.aspx?pageID=497| url-status = live}}</ref>
+
+[[File:Galatasaray SK and Fenerbahçe SK (1924-25).jpg|right|thumb|Galatasaray S.K. and [[Fenerbahçe S.K. (football)|Fenerbahçe S.K.]] in 1924]]
+
+While football in Turkey began to fully develop, Galatasaray won ten more ''Istanbul League'' titles{{citation needed|reason=No source for the claim|date=February 2015}} until 1952. Upon the initiation of professional football in 1952, the first professional but non-national league of Turkey, ''Istanbul Professional League'', was played between 1952 and 1959. Galatasaray won three of these seven titles.
+
+''Türkiye Profesyonel 1. Ligi'' ([[Süper Lig|Turkish Super League]] today) formed in 1959. This is the top-flight professional league in Turkish nationwide football, and the most popular sporting competition in the country. Galatasaray joined all seasons and won 25 league titles since then.
+
+[[File:NihatBekdik.jpg|thumb|upright|left|[[Nihat Bekdik]]]]
+[[File:Gica Hagi.jpg|thumb|upright|[[Gheorghe Hagi]]]]The Turkish Football Federation began organizing the Turkish Cup in the 1962–63 season for Turkish clubs to qualify for the [[UEFA]] competitions. This is the only national cup competition in Turkey. Galatasaray joined all seasons and won 16 trophies since then.<ref>{{cite news| url = http://www.tff.org/default.aspx?pageID=411| title = Information about Turkish Cup| publisher = Tff.org| date = 20 November 2007| access-date = 14 July 2009| archive-date = 28 January 2016| archive-url = https://web.archive.org/web/20160128123920/http://www.tff.org/default.aspx?pageID=411| url-status = live}}</ref>
+
+Historically, one of the clubs biggest achievements came in the [[1986–87 1.Lig|1986–1987]] season where they won national championships in 15 different sport branches. Another achievement in this period was reaching the semi-final of the [[UEFA Cup Winners' Cup|Champions League]] in the [[1988–89 European Cup|1988–89 season]] making Galatasaray the first and only Turkish team to have played a semi-final in this competition.
+
+Galatasaray's most successful era came in the late 1990s, when the club become the first and only Turkish football club to win a major UEFA competition with [[1999–2000 UEFA Cup]]. They were aided in this by one of Turkey's best generation of homegrown footballers who went on to finish third in the [[2002 FIFA World Cup]], after having played in the quarter-finals of [[UEFA Euro 2000]].  Besides the talented local players, the home stadium of [[Ali Sami Yen Stadium]] created a huge advantage, as it was literally dubbed "Hell" by media and the visitors due to the intimidating atmosphere provided by the fans including chants and riots in the crowds.<ref>{{cite news| title = News about Galatasaray Match| url = http://news.bbc.co.uk/2/hi/sport/football/744728.stm| publisher = BBC.co.uk| date = 18 October 2007| access-date = 14 July 2009| archive-date = 12 January 2009| archive-url = https://web.archive.org/web/20090112085115/http://news.bbc.co.uk/2/hi/sport/football/744728.stm| url-status = live}}</ref>
+
+There are many successful footballers who have played for Galatasaray and made their mark on Turkish football history. The team's legendary players include [[Nihat Bekdik]] nicknamed ''Aslan'' (Lion); the 1930s national hero [[Eşfak Aykaç]];<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295602 |title=Eşfak Aykaç Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161909/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295602 |archive-date=17 October 2007 }}</ref> Boduri who died aged 21;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295600 |title=Boduri Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161905/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295600 |archive-date=17 October 2007 }}</ref> Mehmet Leblebi who scored a domestic record of 14 goals in a single match;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295599 |title=Mehmet Leblebi Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161859/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295599 |archive-date=17 October 2007 }}</ref> [[Gündüz Kılıç]] nicknamed ''Baba'' (Father) who was the coach but also the player of his team in the 1950s, with great success in both duties;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295603 |title=Gündüz Kılıç Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161914/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295603 |archive-date=17 October 2007 }}</ref>
+
+Bülent-Reha Eken brothers; [[Suat Mamat]] who scored three goals in the [[1954 FIFA World Cup]];<ref>{{cite news| url = http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295607| title = Suat Mamat Profile| publisher = Galatasaray Official| date = 24 November 2007| access-date = 14 July 2009| archive-date = 17 October 2007| archive-url = https://web.archive.org/web/20071017161919/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295607| url-status = live}}</ref> [[Coşkun Özarı]] who devoted his life to Galatasaray;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295608 |title=Coşkun Özarı Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161924/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295608 |archive-date=17 October 2007 }}</ref> [[Turgay Şeren]] the heroic goalkeeper who was called "the Panther of Berlin" for his national duties;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295609 |title=Turgay Şeren Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161931/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295609 |archive-date=17 October 2007 }}</ref> [[Fatih Terim]], the team captain of Galatasaray and the Turkish national football team for many years, who won the UEFA Cup in 2000 as the Galatasaray's coach;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295611 |title=Fatih Terim Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161942/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295611 |archive-date=17 October 2007 }}</ref> [[Metin Oktay]] the legendary six-time top-scorer of the Turkish Super League;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295610 |title=Metin Oktay Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161936/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295610 |archive-date=17 October 2007 }}</ref> [[Hakan Şükür]], the player who scored most goals in Süper Lig history with 249; [[Zoran Simović]], another skilled goalkeeper known for his penalty saves;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295612 |title=Zoran Simovic Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161949/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295612 |archive-date=17 October 2007 }}</ref> [[Cüneyt Tanman]] who played a record of 342 games for Galatasaray;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295613 |title=Cüneyt Tanman Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161951/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295613 |archive-date=17 October 2007 }}</ref> [[Tanju Çolak]], an extraordinary goalscorer and the 1988 [[European Golden Boot]] winner with Galatasaray;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295615 |title=Tanju Çolak Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017162013/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295615 |archive-date=17 October 2007 }}</ref> [[Xhevat Prekazi|Cevad Prekazi]], an Albanian specializing in free kicks;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295614 |title=Prekazi Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017161958/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295614 |archive-date=17 October 2007 }}</ref> [[Cláudio Taffarel]] the [[FIFA World Cup|World Cup]]-winning goalkeeper for [[Brazil national football team|Brazil]];<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295616 |title=Taffarel Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017162018/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295616 |archive-date=17 October 2007 }}</ref> [[Gheorghe Hagi]], the Romanian international who is still described by some as the best foreign player ever to play in Turkey;<ref>{{cite news|url=http://www.galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295617 |title=Hagi Profile |publisher=Galatasaray Official |date=24 November 2007 |url-status=dead |archive-url=https://web.archive.org/web/20071017162028/http://galatasaray.org/Kurumsal/detay.asp?pid=2423&haberid=295617 |archive-date=17 October 2007 }}</ref> Brazilian striker [[Mário Jardel]], dubbed "Super Mário" by the fans and scored both of Galatasaray's two goals in the 2000 UEFA Super Cup match against [[Real Madrid C.F.|Real Madrid]], along with the man of the match [[Okan Buruk]] who is the current coach. 
+
+{{Blockquote|text=Galatasaray is a team of emotions. It is a team of footballers who are in love with its colors and love each other. Galatasaray is a team of players who work with sacrifice and dedication. Galatasaray doesn't like the conceited, self-centered individuals. In short, Galatasaray is a team of people who pull the rope together, who know how to be sad together and rejoice together..|author=Gündüz Kılıç}}
+
+===Name and pronunciation===
+[[Galatasaray, Beyoğlu|Galatasaray]] ({{IPA|tr|ɡalatasaˈɾaj}}) is a [[quarter (urban subdivision)|quarter]] in [[Karaköy]] in the [[Beyoğlu]] district of [[Istanbul]], located at the northern shore of the [[Golden Horn]]. Its name comes from that of [[Galata]], which may in turn have derived from ''Galatai'' (meaning the "[[Galatians (people)|Galatians]]"), as the [[Celts|Celtic]] tribes were thought to have camped at Galata during the Hellenistic period before settling in [[Galatia]] in central [[Anatolia]]. ''Galatasaray'' translates directly as "Galata Palace" (''saray'' means "palace" in [[Turkish language|Turkish]]). [[Galatasaray High School]], established in the area in 1481, was the progenitor of Galatasaray S.K. as well as other institutions of [[Galatasaray Community]].<ref>{{cite book|last=Tekil|first=Süleyman|title=Galatasaray, Dünden Bugüne 1905–1982|year=1983|publisher=Arset Matbaacılık Kollektif Şti|location=Istanbul|pages=1–13}}</ref>
+
+''Galatasaray'' is a compound word and is pronounced as such, with a very brief pause between the two words.<ref name="galatasaray.org">{{cite web|url=http://www.galatasaray.org/tarih/pages/tarihkurulus.php|title=GALATASARAY.ORG|website=Galatasaray.org|access-date=25 January 2018|archive-date=16 December 2014|archive-url=https://web.archive.org/web/20141216215848/http://www.galatasaray.org/tarih/pages/tarihkurulus.php|url-status=live}}</ref> There is no diminutive form of the club's name. Fans refer to the club either by its full name or by its nickname ''Cim-Bom(-Bom)'', <small>pronounced:</small> {{IPA|tr|dʒim bom (bom)|}}). The person who brought this slogan to Turkey was Sabit Cinol. While Cinol was in Switzerland for education, he also played football. Inspired by the slogan of [[Servette FC|Servette]], the club he played for, Cinol adapted this slogan for Galatasaray, and this adaptation was embraced by the club and the wider community.<ref>{{Cite web |title=Türk takımlarının lakapları ve logolarının anlamları |url=https://www.sabah.com.tr/galeri/spor/turk-takimlarinin-lakaplari-ve-logolarinin-anlamlari |access-date=2023-06-18 |website=Sabah |language=tr |archive-date=5 November 2017 |archive-url=https://web.archive.org/web/20171105211319/http://www.sabah.com.tr/galeri/spor/turk-takimlarinin-lakaplari-ve-logolarinin-anlamlari |url-status=live }}</ref> However, the shortened form "Gala" is sometimes used by English speakers.
+
+==Crest and colours==
+{{Commons|Galatasaray S.K. kits}}
+
+[[File:Old logo of Galatasaray SK.svg|thumb|upright=0.5|left|First crest]]
+Galatasaray's first emblem was drawn by 333 [School Number] Şevki Ege. This was the figure of a spread-winged eagle with a football in its beak. The eagle was a model emblem that Galatasaray dwelled on in the beginning. But when the name did not attract too much interest, Şevki Ege's composition was pushed aside. It was replaced by the current design in the 1920s. This replaced in 1925 by the current "Ghayn-Sin" crest, which are the first two Arabic letters of "G"alata "S"aray, designed by Ayetullah Emin.<ref>{{cite web |url=http://www.galatasaray.org/tarih/pages/tarihlogo.php |title=Galatasaray Spor Kulübü Resmi Internet Sitesi |publisher=Galatasaray.Org |access-date=10 April 2013 |archive-date=16 December 2014 |archive-url=https://web.archive.org/web/20141216201723/http://www.galatasaray.org/tarih/pages/tarihlogo.php |url-status=live }}</ref>
+
+{{Rquote|right|We were picturing the yellow-red flames shining on our team and dreaming that it would take us to victories. Indeed it did.|[[Ali Sami Yen]]}}
+
+At first, the colours of Galatasaray were red and white, like the [[Turkish flag]]. On 6 December 1908, for a match against the football team of the [[Royal Navy]] cruiser {{HMS|Barham|1889|6}}, Galatasaray finally settled on playing in red and yellow, inspired by the [[rose]]s which [[Gül Baba (poet)|Gül Baba]] offered to Sultan [[Bayezid II]].<ref>{{cite web | title = Yellow Red since 100 Years | url = http://www.galatasaray.org/kulupbilgi/pages/yellowred.php | publisher = GALATASARAY.ORG | access-date = 9 December 2009 | archive-date = 30 August 2009 | archive-url = https://web.archive.org/web/20090830184009/http://www.galatasaray.org/kulupbilgi/pages/yellowred.php | url-status = live }}</ref>
+[[Ali Sami Yen]] stated, "''After we have been in and out of several shops, we saw two different elegant-looking wool materials in Fatty Yanko's store at Bahçekapısı (between Eminönü and Sirkeci in Istanbul, now called Bahçekapı). One of them was quite dark red, resembling the cherry color, and the other a rich yellow with a touch of orange. When the sales clerk made the two fabrics fly together with a twist of his hand they became so bright that it reminded us the beauty of a goldfinch. We thought we were looking at the colors flickering in burning fire. We were picturing the yellow-red flames shining on our team and dreaming that it would take us to victories. Indeed it did''."<ref name="hist1" />
+
+=== Kit history ===
+
+==== Home kit ====
+[[File:GalatasarayKitHistoryJuly2026.png|left|thumb|130px|Home kit history]]
+{{Football kit box
+| align      = right
+| pattern_la        = 
+| pattern_b = _galclassic
+| pattern_ra        = 
+| leftarm           = A32638
+| body              = FFDD00
+| rightarm          = FCB514
+| shorts            = FFFFFF
+| socks             = A32638
+| title      = {{center|Galatasaray's classic home kit "Parçalı"}}
+}}
+
+The Galatasaray home kit has always been fundamentally the same since 1908. The traditional shirt of Galatasaray is the eight-piece halved design called "parçalı" (sectional). This consists of the shirt's front, back and sleeves being made up of two colours, resulting in the shirt being split into eight parts. (Two of the same colours are never next to each other within the 8 parts). The colours continue in an alternating order, from yellow to red. This results in the front of the shirt being the opposite of the back and the shirt also having an halved design from the side. This alternating colour order of eight parts creates a complete halved design for the shirt.<ref name="Galatasaray kits">{{cite web |title=Galatasaray kits |publisher=Galatasarayformalari.com |url=http://www.galatasarayformalari.com/formacizimleri/index.html |access-date=10 April 2013 |archive-url=https://web.archive.org/web/20140622172612/http://www.galatasarayformalari.com/formacizimleri/index.html |archive-date=22 June 2014 |url-status=dead}}</ref> The classic eight-piece halved design would become the iconic look of Galatasaray for years to come. The official colours are [[Pantone]] shades 1235 (yellow) and 201 (red).<ref>{{Cite web|url=https://www.galatasaray.org/anasayfa|archiveurl=https://web.archive.org/web/20100706060936/http://www.galatasaray.org/files/GALATASARAY_MEDIAKIT200809.zip|title=GALATASARAY.ORG |archivedate=6 July 2010|url-status=dead|website=Galatasaray.org}}</ref>
+
+===Kit suppliers and shirt sponsors===
+{| class="wikitable" style="text-align:center;margin-left:1em"
+|-
+! rowspan="2" scope="col" | Period
+! colspan="3" rowspan="2" scope="col" | Kit manufacturer
+! colspan="9" scope="col" | Shirt sponsor
+|-
+! colspan="3" scope="col" | Chest<br /><sub>(domestic matches)</sub>
+! scope="col" | Back
+! colspan="3" scope="col" | Sleeve
+! scope="col" | Chest<br /><sub>(European matches)</sub>
+! scope="col" | Sleeve<br /><sub>(European matches)</sub>
+|-
+|1977–78|| colspan="3" |–|| colspan="2" |[[Volvo]]||PeReJa|| colspan="6" |—
+|-
+|1978–79|| rowspan="4" |[[Adidas]]|| colspan="2" |Çamlıca|| colspan="9" |—
+|-
+|1979–80|| colspan="2" |[[Umbro]]|| colspan="3" |Halı Fleks|| rowspan="23" |—|| rowspan="23" |—
+|
+| || rowspan="23" |—|| rowspan="28" |—
+|-
+|1980–81||Umbro||[[Puma (brand)|Puma]]||[[Telefunken]]||[[Tide (brand)#Product line|Alo]]||[[Turkish Airlines]]
+| colspan="2" rowspan="22" |—
+|-
+|1981–82|| colspan="2" |[[Gola (manufacturer)|Gola]]|| colspan="2" rowspan="2" |Borsaş|| rowspan="2" |Meban
+|-
+|1982–83|| colspan="3" |Umbro
+|-
+|1983–84|| colspan="3" |—|| colspan="3" |Telefunken
+|-
+|1984–85|| colspan="2" |Adidas||Fatih|| colspan="2" |[[Modell's]]||[[Denizbank]]
+|-
+|1985–86|| colspan="3" |Adidas|| colspan="3" |Denizbank
+|-
+|1986–91|| colspan="3" |Adidas|| colspan="3" |[[TürkBank]]
+|-
+|1991–95|| colspan="3" |Umbro|| colspan="3" |[[Show TV|SHOW TV]]
+|-
+|1995–97|| colspan="3" rowspan="4" |Adidas|| colspan="3" |[[VakıfBank]]
+|-
+|1997–98|| colspan="3" |Bank Ekspres
+|-
+|1998–2000|| colspan="3" |Marshall Boya
+|-
+|2000–01|| colspan="3" |[[Telsim]]
+|-
+|2001–02|| colspan="3" |[[Lotto Sport Italia|Lotto]]|| colspan="3" rowspan="2" |[[Avea|Aria]]
+|-
+|2002–04|| colspan="3" rowspan="2" |Umbro
+|-
+|2004–05|| colspan="3" rowspan="2" |[[Avea]]
+|-
+|2005–09|| colspan="3" rowspan="2" |Adidas
+|-
+|2009–11|| colspan="3" rowspan="2" |[[Türk Telekom]]
+|-
+|2011–14|| colspan="3" rowspan="11" |[[Nike, Inc.|Nike]]
+|-
+|2014–15|| colspan="3" |[[Huawei]]
+|-
+|2015–16|| colspan="3" |Dumankaya
+|-
+|2016|| colspan="3" |[[United Nations Development Programme|UNDP]]
+|-
+|2016–17|| colspan="3" rowspan="2" |Nef
+|-
+|2017–19|| || colspan="3" | || rowspan="4" |Turkish Airlines
+|-
+|2019–20|| colspan="3" |Terra Pizza||Bilyoner|| colspan="3" |Magdeburger Sigorta
+|-
+|2020–21|| colspan="3" rowspan="5" |[[Sixt]]||Magdeburger Sigorta
+| colspan="3" |Nesine.com
+|-
+|2021–22
+| rowspan="2" |Nesine.com
+| colspan="3" |[[Getir]]
+|-
+|2022–23|| colspan="3" |Tunç Holding||—
+|-
+|2023–24||Tatilsepeti||Bilyoner
+|GKN Kargo
+|Yünsa|| rowspan="3" |[[SOCAR]]|| rowspan="4" |Turkish Airlines
+|-
+|2024–25
+| colspan="3" rowspan="3" |Puma
+|Pasifik Holding
+|[[Arkham (cryptocurrency exchange)|Arkham]]|| colspan="2" |Bilyoner
+|-
+|2025–26|| colspan="3" rowspan="2" |Pasifik Holding||CW Enerji||Arkham 
+| colspan="2" |Misli
+|-
+|2026–27
+|—
+|Misli
+| colspan="2" |Sürat Kargo
+|Pasifik Holding
+|}
+
+==Grounds==
+{{Main|Ali Sami Yen Stadı|Rams Park}}
+
+[[File:Turktelekomarenaskgalatasaray.jpg|thumb|Exterior of [[Rams Park]]]]
+[[File:Turk_Telekom_Arena_-_panoramio.jpg|thumb|Main road to Rams Park]]
+
+===Ali Sami Yen Stadium===
+When Galatasaray were formed no Turkish teams had their own home ground, and all games in the [[Istanbul Football League]] took place at [[Papazın Çayırı]] – now the site of [[Fenerbahçe]]'s [[Şükrü Saracoğlu Stadium]]. In 1921 the city's first proper football stadium was constructed, [[Taksim Stadium]], which was used as the home ground for all of Istanbul's teams.<ref>{{cite web|url=http://www.istanbulunenleri.com/?p=23 |title=En Eski Stadı |date=16 September 2007 |publisher=İstanbul'un Enleri |url-status=dead |archive-url=https://web.archive.org/web/20081222122441/http://www.istanbulunenleri.com/?p=23 |archive-date=22 December 2008 }}</ref> When the historic Taksim Stadium was demolished in 1940, Galatasaray decided to build a large, modern stadium. Due to difficulties stemming from World War II, construction was delayed for over two decades. In this period, they played in [[Şeref Stadium|Şeref Stadi]] and [[BJK İnönü Stadium|Dolmabahçe Stadi]]
+On 20 December 1964, [[Ali Sami Yen Stadium]] opened.<ref>{{cite web |url=http://www.galatasaray.org/english/corporate/facilities/tesis.asp?tesis=1 |title= Ali Sami Yen Stadium |access-date=26 November 2007 |archive-url = https://web.archive.org/web/20070609231747/http://www.galatasaray.org/english/corporate/facilities/tesis.asp?tesis=1 |archive-date = 9 June 2007}}</ref> Named after the founder of Galatasaray, [[Ali Sami Yen]], it was in the [[Mecidiyeköy]] quarter of the [[Şişli]] district at the center of the city. In 1964, the stadium had a capacity of over 35,000. Due to improvements in security and prohibition of non-seater spectators, the [[all-seater]] capacity was reduced to 22,000 in 1993. A few years later, the rebuild of main stand, which was damaged by an earthquake, slightly increased the capacity.<ref>{{cite web |url=https://www.stadiumguide.com/alisemiyen.htm |title=Ali Sami Yen Stadium Information |access-date=26 November 2007 |work=The Stadium Guide |archive-date=25 December 2011 |archive-url=https://web.archive.org/web/20111225015708/http://stadiumguide.com/alisemiyen.htm |url-status=live }}</ref>
+After 2002, when [[Atatürk Olympic Stadium]] was built for [[Istanbul]]'s Olympic Games bid, Galatasaray started to play [[UEFA Champions League|European Cup]] matches there. The attendance record among Turkish stadiums was broken there, in Galatasaray–[[Olympiacos F.C.|Olympiacos]] match played in front of 79,414 spectators. Yet, [[Ali Sami Yen Stadium]] has historic importance for Galatasaray fans although it is smaller and older.<ref>{{cite news |title=Zulümpiyat! Stadı |url=http://www.fotomac.com.tr/2006/10/20/gal105.html |publisher=Fotomaç |date=20 October 2006 |access-date=15 July 2007 |archive-date=3 March 2016 |archive-url=https://web.archive.org/web/20160303181317/http://www.fotomac.com.tr/2006/10/20/gal105.html |url-status=live }}</ref>
+The stadium was demolished in 2011 after Galatasaray moved to the newly built [[Rams Park]].
+
+===Rams Park===
+
+The new home ground of Galatasaray is the newly built [[Rams Park]] in the Seyrantepe area of [[Sarıyer]].<ref>{{Cite news|url=http://www.turktelekomstadyumu.com/konum|title=Türk Telekom Stadyumu|work=Türk Telekom|access-date=2018-03-14|archive-date=15 March 2018|archive-url=https://web.archive.org/web/20180315041801/http://www.turktelekomstadyumu.com/konum|url-status=dead}}</ref> It is also known as Ali Sami Yen Spor Kompleksi. The new stadium, which was opened on 15 January 2011, has a capacity of 53,387 seats, making it the largest private stadium used by a club in Turkey.<ref>{{cite web|title=Stadium info|url=http://www.turktelekomarena.com.tr/stad-bilgileri |publisher=Galatasaray SK |access-date=9 November 2011|url-status=dead|archive-date=4 November 2011|archive-url=https://web.archive.org/web/20111104060207/http://www.turktelekomarena.com.tr/stad-bilgileri}}</ref>
+
+The roof of the stadium contains 10,404 [[Solar panel|solar panels]], earning it the [[Guinness World Records|Guinness World Record]] for "the most powerful solar output from a sports stadium" (4.2 [[Watt|MW]]).<ref>{{Cite web |date=2022-10-03 |title=This famous football club has saved €400,000 from its solar roof |url=https://www.euronews.com/green/2022/10/03/green-galatasaray-turkish-football-giant-saves-almost-400000-from-its-solar-roof |access-date=2025-08-24 |website=euronews |language=en}}</ref> In 2025, Rams Park ranked second on the [[World Economic Forum]]'s list of the world's seven most environmentally friendly stadiums.<ref>Galatasaray SK: [https://www.galatasaray.org/haber/ali-sami-yen-spor-kompleksi-rams-park/dunyanin-gozu-rams-parkta/58122 Dünyanın gözü RAMS Park'ta!] 15 July 2025, 5:05 PM</ref>
+
+====Stadium rituals====
+Since 1992, after every goal scored by Galatasaray, the chorus of the song "[[I Will Survive]]" by the [[Hermes House Band]] is played, followed by the sound of a roaring lion. However, two players have a unique song played in the stadium after they score: [[Mauro Icardi]] ("Aşkın Olayım") and [[Bafétimbi Gomis|Bafetimbi Gomis]] ("Sen Olsan Bari"). In addition, after the starting 11 is announced in the stadium, the Galatasaray "Warchant" is played, accompanied by what the fans call a "scarf show," where they display and wave their scarves, banners and flags as the start of the song "Gerçekleri Tarih Yazar" is played. After the match, if Galatasaray wins, the fans will call the team to the stands to celebrate. In these celebrations, the players and fans perform a signature [[chant]] called an "üçlü". The "üçlü" ritual is also performed by the fans at the start of every match.{{fact|date=January 2026}}
+
+=== Stadium history ===
+{{Col-begin|width=auto}}
+{{Col-break}}
+{| class="wikitable sortable" style="text-align:center;"
+|-
+!#
+!Stadium
+!Years<ref>{{cite web|url=http://www.trt.net.tr/Haber/HaberDetay.aspx?HaberKodu=2f16137c-d2f1-4ec6-94b8-b381b5e3c5bc|title=TRT - Anasayfa|website=TRT|access-date=10 January 2011|archive-date=12 January 2011|archive-url=https://web.archive.org/web/20110112041531/http://www.trt.net.tr/Haber/HaberDetay.aspx?HaberKodu=2f16137c-d2f1-4ec6-94b8-b381b5e3c5bc|url-status=live}}</ref>
+|-
+|1
+|align="left"|[[Şükrü Saracoğlu Stadium|Papazın Çayırı]]
+|1905–1921
+|-
+|2
+|align="left"|[[Taksim Stadium|Taksim Stadı]]
+|1921–1940
+|-
+|3
+|align="left"|[[Şeref Stadium|Şeref Stadı]]
+|1940–1948
+|-
+|4
+|align="left"|[[BJK İnönü Stadium|Dolmabahçe Stadı]]
+|1948–1966
+|-
+|5
+|align="left"|[[Ali Sami Yen Stadium|Ali Sami Yen Stadı]]
+|1966–1972
+|-
+|6
+|align="left"|[[BJK İnönü Stadium|Dolmabahçe Stadı]]
+|1972–1980
+|-
+|7
+|align="left"|[[Ali Sami Yen Stadium|Ali Sami Yen Stadı]]
+|1980–1984
+|-
+|8
+|align="left"|[[BJK İnönü Stadium|Dolmabahçe Stadı]]
+|1984–1986
+|-
+|9
+|align="left"|[[Ali Sami Yen Stadium|Ali Sami Yen Stadı]]
+|1986–2003
+|-
+|10
+|align="left"|[[Atatürk Olympic Stadium|Atatürk Olimpiyat Stadı]]
+|2003–2004
+|-
+|11
+|align="left"|[[Ali Sami Yen Stadium|Ali Sami Yen Stadı]]
+|2004–2011
+|-
+|12
+|align="left"|[[Rams Park]]
+|2011–
+|}
+{{Col-break|gap=8em}}
+{| class="wikitable sortable" style="text-align:center;"
+|-
+!#
+!Stadium
+!Years played
+|-
+|1
+|align="left"|[[Ali Sami Yen Stadium|Ali Sami Yen Stadı]]
+|34
+|-
+|2
+|align="left"|[[BJK İnönü Stadium|Dolmabahçe Stadı]]
+|28
+|-
+|3
+|align="left"|[[Taksim Stadium|Taksim Stadı]]
+|18
+|-
+|4
+|align="left"|[[Şükrü Saracoğlu Stadium|Papazın Çayırı]]
+|17
+|-
+|5
+|align="left"|[[Rams Park]]
+|{{Age|15 January 2011}}
+|-
+|6
+|align="left"|[[Şeref Stadium|Şeref Stadı]]
+|8
+|-
+|7
+|align="left"|[[Atatürk Olympic Stadium|Atatürk Olimpiyat Stadı]]
+|1
+|}
+{{Col-break|gap=8em}}
+[[File:Türk Telekom Arena Galatasaray Store.jpg|thumb|Galatasaray Store at Rams Park]]
+{{Col-end}}
+
+==Support and fanbase==
+
+===European matches===
+[[File:GS-FB 3-1 Panorama.jpg|right|thumb|Galatasaray fans]]
+
+Galatasaray fans place significant emphasis on European competitions. The club's supporters refer to Galatasaray as the "Conqueror of Europe", a nickname that references the club's victories in the [[UEFA Cup]] and the [[UEFA Super Cup]] during the 1999–2000 season. Galatasaray fans, including the group [[ultrAslan]], have been described as among the most vocal supporters in European football. In an interview, [[Ryan Giggs]] commented on the atmosphere at Galatasaray's stadium: ''"Three hours before kick-off, we went out to have a look at the pitch and the stadium was overcrowded! The chanting was brilliant: one side starts, then the other, then quiet, then all of them chanting! The players really enjoyed it. Before it was good, after it wasn't for us."<ref>{{cite web|last=Minshull|first=Phil|title=Goodbye to Hell|url=https://www.bbc.co.uk/blogs/philminshull/2011/01/goodbye_to_hell.html#more|publisher=BBC|access-date=9 November 2011|archive-date=29 November 2011|archive-url=https://web.archive.org/web/20111129215740/http://www.bbc.co.uk/blogs/philminshull/2011/01/goodbye_to_hell.html#more|url-status=live}}</ref><ref>{{cite web|last=Tozar|first=Türker|title=Galatasaray depart Ali Sami Yen stadium with win|date=11 January 2011|url=http://www.uefa.com/memberassociations/association=tur/news/newsid=1585450.html|publisher=UEFA|access-date=9 November 2011|archive-date=19 September 2017|archive-url=https://web.archive.org/web/20170919204735/http://www.uefa.com/memberassociations/association=tur/news/newsid=1585450.html|url-status=dead}}</ref>''
+
+===Records===
+Galatasaray fans broke the "loudest crowd roar at a sport stadium" record on 18 March 2011 at Galatasaray's new stadium [[Rams Park]] in Istanbul. A peak reading of 140.76 dBA was recorded.<ref>{{citation| title = Loudest Crowd Roar At A Sport Stadium| url = http://www.guinnessworldrecords.com/world-records/1/loudest-crowd-roar-at-a-sports-stadium| publisher = Guinness World Records| date = 22 March 2011| access-date = 29 April 2013| archive-date = 17 October 2014| archive-url = https://web.archive.org/web/20141017062753/http://www.guinnessworldrecords.com/world-records/1/loudest-crowd-roar-at-a-sports-stadium| url-status = live}}</ref>
+
+On 12 May 2024, Galatasaray broke the longest home winning streak record (17), beating their own record (14 on 11 March 2023) in Turkish [[Süper Lig]] history with a 3–2 win over [[Fatih Karagümrük S.K.|FK Karagümrük]].<ref>{{Cite web |work=beIN SPORTS |date=2024-05-27 |title=Galatasaray rekorlarla şampiyonluğa koştu |url=https://beinsports.com.tr/haber/galatasaray-rekorlarla-sampiyonluga-kostu |access-date=2024-05-27 |language=tr-TR |archive-date=27 May 2024 |archive-url=https://web.archive.org/web/20240527112216/https://beinsports.com.tr/haber/galatasaray-rekorlarla-sampiyonluga-kostu |url-status=live }}</ref>
+
+=== Chants ===
+Galatasaray fans' chants are an integral part of their football culture, creating a hostile and loud environment.{{cn|date=April 2025}} Some of Galatasaray's most well known chants include:
+{| class="wikitable sortable"
+|+
+!Chant name
+!Lyrics (Turkish)
+!Lyrics (English)
+|-
+|''Gerçekleri Tarih Yazar''
+''(History Writes the Truth)''
+|Dört sene üst üste şampiyon olduk. Avrupa'nın kralı olduk. Gerçekleri tarih yazar, tarihi de Galatasaray.
+|We became champions four years in a row. We became the king of Europe. History writes the truth, and history is written by Galatasaray. 
+|-
+|''Şereftir Seni Sevmek''
+''(It Is An Honour To Love You)''
+|Şereftir seni sevmek, senle ağlayıp gülmek. Galatasaray sevgisi sürecek sonsuza dek. Yetmiyor ki stadlar, kalbimiz senle çarpar. Layıksın bu sevgiye, şanlı Galatasaray.
+|It is an honour to love you, to cry and laugh with you. The love for Galatasaray will last forever. Stadiums are not enough. Our hearts beat with you. You are worthy of this love, glorious Galatasaray.
+|-
+|''Adanmış Hayatların Umudu''
+''(The Hope of Dedicated Lives)''
+|Sen gözümün nuru, adanmış hayatların umudu, şanlı Galatasaray. Ol, sen şampiyon ol, inlesin tüm ülke zaferinle, şanlı Galatasaray.
+|You're the light of my eyes, the hope of dedicated lives, glorious Galatasaray. Be, be the champion, let the whole country moan with your victory, glorious Galatasaray.
+|-
+|''Çocukluk Aşkımsın''
+''(You Are My Childhood Love)''
+|Çocukluk aşkımsın, sen ilk göz ağrımsın. Kimseyi, kimseyi, sevmedim senin gibi. Sevdanın uğruna terk ettim her şeyi. Hayatın anlamı Galatasaray.
+|You are my childhood love. You are my first love. I’ve loved no one, no one like you. For the sake of your love, I gave up everything. The meaning of life is Galatasaray.
+|}
+There are dozens of other chants however those listed above are the most popular.<ref>{{Cite web |title=galatasaray tezahüratları |url=https://rerererarara.net/galatasaray-tezahuratlari--916 |access-date=2025-02-02 |website=Galatasaray Sözlük |language=tr-TR}}</ref><ref>{{Citation |title=Galatasaray – Saldır Galatasaray (Galatasaray Marşı) |url=https://genius.com/Galatasaray-saldr-galatasaray-galatasaray-mars-lyrics |access-date=2025-02-02}}</ref><ref>{{Cite web |title=Galatasaray – Adanmış Hayatların Umudu |url=https://genius.com/Galatasaray-adanms-hayatlarn-umudu-annotated |access-date=2025-02-02 |website=Genius}}</ref><ref>{{Cite web |title=Turkish Tribunes - Çocukluk Aşkımsın Galatasaray lyrics {{!}} Musixmatch |url=https://www.musixmatch.com/lyrics/Turkish-Tribunes/%C3%87ocukluk-A%C5%9Fk%C4%B1ms%C4%B1n-Galatasaray |access-date=2025-02-02 |website=Musixmatch.com |language=en}}</ref>
+
+===Istanbul derbies===
+{{Main|The Intercontinental Derby (football)|Beşiktaş–Galatasaray rivalry}}
+"The big three" clubs of [[Istanbul]] – [[Beşiktaş J.K.|Beşiktaş]], [[Fenerbahçe S.K. (football)|Fenerbahçe]] and Galatasaray – have a century-long history of rivalry. The Galatasaray–Fenerbahçe rivalry is the primary Istanbul derby and the most important rivalry in Turkish sports.<ref>{{cite web|url=http://galatasarayli.weebly.com/istanbul-derbies.html|title=Istanbul Derbies|website=GALATASARAY|access-date=9 September 2014|archive-date=10 September 2014|archive-url=https://web.archive.org/web/20140910200249/http://galatasarayli.weebly.com/istanbul-derbies.html|url-status=live}}</ref> The rivalry poses a symbolic importance to supporters due to an assumed superiority that comes with winning the derby. Supporters are often quoted as stating that winning the league without winning the derby is hollow. There is always huge interest in the derby due to its fierce nature on and off the pitch. Many documentaries have been made about the derby including an episode of "[[The Real Football Factories International]]". The rivalry has led to violence among supporters on numerous occasions, though this has been on the decline in recent years. The typical features of derby days include jammed traffic near the sold out stadium, loud support throughout the match and taunting choreography displays by supporters before kick off.<ref>{{cite news| title = Turkey to send anti-terror police to Leeds to protect Galatasaray| url = https://www.cbc.ca/sports/turkey-to-send-anti-terror-police-to-leeds-to-protect-galatasaray-1.227376| publisher = CBC| date = 11 November 2000| access-date = 14 July 2009| archive-date = 21 July 2009| archive-url = https://web.archive.org/web/20090721061010/http://www.cbc.ca/sports/story/2000/04/17/galatasaray_leeds000417.html| url-status = live}}</ref> Other top level Istanbul derbies include the teams [[İstanbul Büyükşehir Belediyespor (football team)|İstanbul Başakşehir]] and [[Kasımpaşa S.K.|Kasımpaşa]], although these teams pose a minor rivalry as the history and the nationwide attention to the derbies among the big three is unmatched.
+
+Torches, smoke, drums, flags and giant posters are used to create visual grandeur and apply psychological pressure on visiting teams, which fans call "welcoming them to hell".<ref>{{cite news|title=Galatasaray find new home while 'Hell' rebuilt |url=http://www.abc.net.au/sport/content/s874472.htm |publisher=ABC Sport |date=7 June 2003 |url-status=dead |archive-url=https://web.archive.org/web/20080318093804/http://www.abc.net.au/sport/content/s874472.htm |archive-date=18 March 2008}}</ref>
+
+==Honours==
+{{See also|List of Galatasaray S.K. records and statistics|Galatasaray S.K. in international football}}
+{| class="wikitable sortable plainrowheaders" style="font-size:95%; text-align:center;"
+|+Galatasaray S.K. honours
+!style="width: 10%;"|Type
+!style="width: 10%;"|Competition
+!style="width: 5%;"|Titles
+!style="width: 30%;"|Seasons
+|-
+| rowspan="6" |'''Domestic'''
+! scope=col|[[Süper Lig]]
+|scope=col style="background-color: gold" |'''26'''
+|
+[[1961–62 Turkish National League|1961–62]], 
+[[1962–63 Turkish National League|1962–63]], [[1968–69 1.Lig|1968–69]], [[1970–71 1.Lig|1970–71]], [[1971–72 1.Lig|1971–72]], [[1972–73 1.Lig|1972–73]], [[1986–87 1.Lig|1986–87]], [[1987–88 1.Lig|1987–88]], [[1992–93 1.Lig|1992–93]], [[1993–94 1.Lig|1993–94]], 
+[[1996–97 1.Lig|1996–97]], [[1997–98 1.Lig|1997–98]], [[1998–99 1.Lig|1998–99]], [[1999–2000 1.Lig|1999–2000]], [[2001–02 Süper Lig|2001–02]], [[2005–06 Süper Lig|2005–06]], [[2007–08 Süper Lig|2007–08]], [[2011–12 Süper Lig|2011–12]], [[2012–13 Süper Lig|2012–13]], [[2014–15 Süper Lig|2014–15]], [[2017–18 Süper Lig|2017–18]], [[2018–19 Süper Lig|2018–19]], [[2022–23 Süper Lig|2022–23]], [[2023–24 Süper Lig|2023–24]], [[2024–25 Süper Lig|2024–25]], [[2025-26 Süper Lig|2025–26]]
+|-
+! scope=col|[[Turkish Cup]]
+|scope=col style="background-color: gold" |'''19'''
+|
+[[1962-63 Turkish Cup|1962–63]], 
+[[1963-64 Turkish Cup|1963–64]], 
+[[1964-65 Turkish Cup|1964–65]], 
+[[1965–66 Turkish Cup|1965–66]], 
+[[1972-73 Turkish Cup|1972–73]], 
+[[1975-76 Turkish Cup|1975–76]],
+[[1981-82 Turkish Cup|1981–82]], 
+[[1984-85 Turkish Cup|1984–85]], 
+[[1990-91 Turkish Cup|1990–91]], 
+[[1992–93 Turkish Cup|1992–93]], 
+[[1995–96 Turkish Cup|1995–96]], 
+[[1998–99 Turkish Cup|1998–99]], 
+[[1999–2000 Turkish Cup|1999–2000]], 
+[[2004–05 Turkish Cup|2004–05]], 
+[[2013–14 Turkish Cup|2013–14]], 
+[[2014–15 Turkish Cup|2014–15]], 
+[[2015–16 Turkish Cup|2015–16]], 
+[[2018–19 Turkish Cup|2018–19]], [[2024–25 Turkish Cup|2024–25]]
+|-
+! scope=col|[[Turkish Super Cup]]
+|scope=col style="background-color: gold" |'''17'''
+|
+[[1966 Presidential Cup|1966]], 
+[[1969 Presidential Cup|1969]], 
+[[1972 Presidential Cup|1972]], 
+[[1982 Presidential Cup|1982]], 
+[[1987 Presidential Cup|1987]], 
+[[1988 Presidential Cup|1988]], 
+[[1991 Presidential Cup|1991]], 
+[[1993 Presidential Cup|1993]], 
+[[1996 Presidential Cup|1996]], 
+[[1997 Presidential Cup|1997]], 
+[[2008 Turkish Super Cup|2008]], 
+[[2012 Turkish Super Cup|2012]], 
+[[2013 Turkish Super Cup|2013]], 
+[[2015 Turkish Super Cup|2015]], 
+[[2016 Turkish Super Cup|2016]], 
+[[2019 Turkish Super Cup|2019]], 
+[[2023 Turkish Super Cup|2023]]
+|-
+![[Prime Minister's Cup (Turkey)|Prime Minister's Cup]]
+|'''5'''
+|1975, 1979, 1986, 1990, 1995
+|-
+![[Turkish National Division]]
+|'''1'''
+|[[1939 Turkish National Division|1939]]
+|-
+!50th Anniversary Cup
+|scope=col style="background-color: gold" |'''1'''
+|1973
+|-
+| rowspan="2" |'''Continental'''
+! scope="col" |[[UEFA Cup]]
+|'''1'''
+|[[1999–2000 UEFA Cup|1999–2000]]
+|-
+! scope="col" |[[UEFA Super Cup]]
+|'''1'''
+|[[2000 UEFA Super Cup|2000]]
+|-
+| rowspan="2" |'''Regional'''
+![[Istanbul Football League]]
+|'''15'''
+|[[1908–09 Istanbul Football League|1908–09]], [[1909–10 Istanbul Football League|1909–10]], [[1910–11 Istanbul Football League|1910–11]], [[1914–15 Istanbul Football League|1914–15]], [[1915–16 Istanbul Football League|1915–16]], [[1921–22 Istanbul Football League|1921–22]], [[1924–25 Istanbul Football League|1924–25]], [[1925–26 Istanbul Football League|1925–26]], [[1926–27 Istanbul Football League|1926–27]], [[1928–29 Istanbul Football League|1928–29]], [[1930–31 Istanbul Football League|1930–31]], [[1948–49 Istanbul Football League|1948–49]], [[1954–55 Istanbul Football League|1954–55]], [[1955–56 Istanbul Football League|1955–56]], [[1957–58 Istanbul Football League|1957–58]]
+|-
+![[Istanbul Football Cup]]
+|scope=col style="background-color: gold" |'''2'''{{sup|S}}
+|[[1942 Istanbul Football Cup|1942]], [[1943 Istanbul Football Cup|1943]]
+|}
+* {{legend|gold|record}}
+* {{sup|S}} Shared record
+
+=== Doubles, Trebles and Quadruples ===
+
+* '''[[Treble (association football)#Men|Quadruples]]'''
+** '''Süper Lig, Turkish Cup, UEFA Europa League, UEFA Super Cup (1):''' [[1999–2000 Galatasaray S.K. season|1999–2000]]
+*'''[[Treble (association football)|Trebles]]'''
+** '''Süper Lig, Turkish Cup and TFF Super Cup (2):''' [[1992–93 Galatasaray S.K. season|1992–93]], [[2014-15 Galatasaray S.K. season|2014-15]], [[2018–19 Galatasaray S.K. season|2018–19]]
+*'''[[Double (association football)|Doubles]]'''
+** '''Süper Lig and Turkish Cup (5):''' [[1962–63 Galatasaray S.K. season|1962–63]], [[1972–73 Galatasaray S.K. season|1972–73]], [[1998–99 Galatasaray S.K. season|1998–99]], [[2018-19 Galatasaray S.K. season|2018–19]], [[2024–25 Galatasaray S.K. season|2024–25]]
+** '''Süper Lig and TFF Super Cup (9):''' [[1968–69 Galatasaray S.K. season|1968–69]], [[1971–72 Galatasaray S.K. season|1971–72]], [[1986–87 Galatasaray S.K. season|1986–87]], [[1987–88 Galatasaray S.K. season|1987–88]], [[1996–97 Galatasaray S.K. season|1996–97]], [[2007–08 Galatasaray S.K. season|2007–08]], [[2011–12 Galatasaray S.K. season|2011–12]], [[2012–13 Galatasaray S.K. season|2012–13]], [[2022–23 Galatasaray S.K. season|2022–23]]
+
+=== Other ===
+* '''[[Turkish Amateur Football Championship]]'''
+** '''Winners (1):''' 1952
+* '''[[Istanbul Shield]]'''
+** '''Winners (1):''' 1932–33
+* '''[[TSYD Cup]]'''
+** '''Winners (12):''' 1963, 1966, 1967, 1970, 1977, 1981, 1987, 1991, 1992, 1997, 1998, 1999 '''(shared-record)'''
+** ''Runners-up (9):'' 1965, 1969, 1971, 1973, 1976, 1979, 1980, 1986, 1991
+* '''[[Atatürk Gazi Cup]]'''
+** '''Winners (1):''' 1928
+* '''[[Emirates Cup]]'''
+** '''Winners (1):''' [[2013 Emirates Cup|2013]]
+*'''[[Antalya Cup]]'''
+** '''Winners (1):''' 2014<ref>{{Cite web |title=Turkish Airlines Antalya Cup Galatasaray'ın |url=https://www.galatasaray.org/haber/futbol/hazirlik-kamplari/turkish-airlines-antalya-cup-galatasarayin/8115 |access-date=2025-01-12 |website=Galatasaray.org}}</ref>
+*'''[[Uhrencup]]'''
+** '''Winners (1):''' 2016<ref>{{Cite web |title=Uhrencup'ta Şampiyon Galatasaray! |url=https://www.galatasaray.org/haber/futbol/hazirlik-kamplari/uhrencupta-sampiyon-galatasaray/32823 |access-date=2025-01-12 |website=Galatasaray.org}}</ref>
+
+==Players==
+===Current squad===
+{{updated|4 September 2026}}<ref name="Current squad">{{cite web|title=Squad|url=https://www.galatasaray.org/pl/futbol-takim-kadrosu/9|publisher=Galatasaray S.K.|access-date=5 August 2018|archive-date=6 May 2023|archive-url=https://web.archive.org/web/20230506065818/https://www.galatasaray.org/pl/futbol-takim-kadrosu/9|url-status=live}}</ref><ref>{{cite web |title=Galatasaray &#124; Squad |url=https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/ |website=[[UEFA]] |access-date=21 August 2024}}</ref>
+
+{{Fs start}}
+{{Fs player|no=1|nat=TUR|pos=GK|name=[[Uğurcan Çakır]]|other=}}
+{{Fs player|no=3|nat=FRA|pos=DF|name=[[El Chadaille Bitshiabu|Chadaille Bitshiabu]]|other=<small>on loan from [[RB Leipzig]]</small>}}
+{{Fs player|no=4|nat=SEN|pos=DF|name=[[Ismail Jakobs]]|other=}}
+{{Fs player|no=5|nat=TUR|pos=MF|name=[[Eyüp Aydın]]|other=}}
+{{Fs player|no=6|nat=COL|pos=DF|name=[[Davinson Sánchez]]|other=}}
+{{Fs player|no=7|nat=HUN|pos=DF|name=[[Roland Sallai]]}}
+{{Fs player|no=8|nat=BRA|pos=MF|name=[[Gabriel Sara]]|other=}}
+{{Fs player|no=10|nat=GER|pos=FW|name=[[Leroy Sané]]|other=}}
+{{Fs player|no=11|nat=TUR|pos=FW|name=[[Yunus Akgün]]|other=[[Captain (association football)|3rd captain]]}}
+{{Fs player|no=17|nat=TUR|pos=DF|name=[[Eren Elmalı]]|other=}}
+{{Fs player|no=18|nat=FRA|pos=MF|name=[[Lesley Ugochukwu]]|other=<small>on loan from [[Burnley F.C.|Burnley]]</small>}}
+{{Fs player|no=19|nat=TUR|pos=GK|name=[[Günay Güvenç]]|other=}}
+{{Fs player|no=20|nat=GER|pos=MF|name=[[İlkay Gündoğan]]|other=}}
+{{Fs player|no=21|nat=TUR|pos=FW|name=[[Deniz Gül]]|other=}}
+{{Fs player|no=23|nat=TUR|pos=DF|name=[[Kaan Ayhan]]|other=[[Captain (association football)|vice-captain]]}}
+{{Fs player|no=24|nat=TUR|pos=GK|name=[[Jankat Yılmaz]]|other=}}
+{{Football squad mid}}
+{{Fs player|no=27|nat=POR|pos=FW|name=[[Rafael Leão]]|other=}}
+{{Fs player|no=29|nat=ARG|pos=MF|name=[[Armando Güner]]|other=}}
+{{Fs player|no=34|nat=URU|pos=MF|name=[[Lucas Torreira]]|other=}}
+{{Fs player|no=42|nat=TUR|pos=DF|name=[[Abdülkerim Bardakcı]]|other=[[Captain (association football)|captain]]}}
+{{Fs player|no=45|nat=NGA|pos=FW|name=[[Victor Osimhen]]|other=}}
+{{Fs player|no=53|nat=TUR|pos=FW|name=[[Barış Alper Yılmaz|Barış Yılmaz]]|other=[[Captain (association football)|4th captain]]}}
+{{Fs player|no=60|nat=TUR|pos=GK|name=Arda Yılmaz|other=}}
+{{Fs player|no=62|nat=TUR|pos=FW|name=[[Ada Yüzgeç]]|other=}}
+{{Fs player|no=70|nat=TUR|pos=GK|name=Enes Büyük|other=}}
+{{Fs player|no=73|nat=TUR|pos=MF|name=[[Berat Luş]]|other=}}
+{{Fs player|no=74|nat=GNB|pos=MF|name=[[Renato Nhaga]]}}
+{{Fs player|no=83|nat=RUS|pos=MF|name=[[Aleksey Batrakov]]}}
+{{Fs player|no=88|nat=TUR|pos=DF|name=[[Kazımcan Karataş]]|other=}}
+{{Fs player|no=90|nat=CIV|pos=DF|name=[[Wilfried Singo]]|other=}}
+{{Fs player|no=91|nat=TUR|pos=DF|name=[[Arda Ünyay]]|other=}}
+{{Fs player|no=99|nat=GAB|pos=MF|name=[[Mario Lemina]]|other=}}
+{{Fs end}}
+
+===Academy players with first team shirt numbers===
+{{Fs start}}
+{{Fs player|no=51|nat=TUR|pos=FW|name=Arda Tagay|other=}}
+{{Fs player|no=52|nat=TUR|pos=GK|name=Cem Eroğlu|other=}}
+{{Fs player|no=56|nat=TUR|pos=DF|name=Yusuf Sivaslıoğlu|other=}}
+{{Fs player|no=57|nat=TUR|pos=MF|name=Oğulcan Yançel|other=}}
+{{Fs player|no=58|nat=USA|pos=MF|name=Ada Karatepe|other=}}
+{{Fs player|no=63|nat=TUR|pos=DF|name=Abdulsamet Şimşek|other=}}
+{{Fs mid}}
+{{Fs player|no=64|nat=TUR|pos=DF|name=Dağhan Kahraman|other=}}
+{{Fs player|no=67|nat=TUR|pos=MF|name=Eyüp Karasu|other=}}
+{{Fs player|no=68|nat=TUR|pos=MF|name=Furkan Koçak|other=}}
+{{Fs player|no=71|nat=TUR|pos=DF|name=Cihan Akgün|other=}}
+{{Fs player|no=75|nat=TUR|pos=DF|name=Emir Esen|other=}}
+{{Fs player|no=76|nat=TUR|pos=MF|name=Onur Yıldız|other=}}
+{{Fs player|no=78|nat=TUR|pos=FW|name=Efe Gündal|other=}}
+{{Fs end}}
+
+===Out on loan===
+{{Fs start}}
+{{Fs player|no=|nat=TUR|pos=DF|name=Ali Yeşilyurt|other=<small>at {{flagicon|TUR}} [[Elazığspor]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=COL|pos=DF|name=[[Carlos Cuesta (footballer)|Carlos Cuesta]]|other=<small>at {{flagicon|BRA}} [[CR Vasco da Gama|Vasco]] until 31 December 2026</small>}}
+{{Fs player|no=|nat=POL|pos=MF|name=[[Przemysław Frankowski]]|other=<small>at {{flagicon|FRA}} [[FC Rennes|Rennes]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=TUR|pos=DF|name=[[Metehan Baltacı]]|other=<small>at {{flagicon|TUR}} [[Gençlerbirliği]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=DEN|pos=DF|name=[[Elias Jelert]]|other=<small>at {{flagicon|FRA}} [[Le Havre AC|Le Havre]] until 30 June 2027</small>}}
+{{fs mid}}
+{{Fs player|no=|nat=TUR|pos=MF|name=Berat Yılmaz|other=<small>at {{flagicon|TUR}} [[Ümraniyespor]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=TUR|pos=MF|name=[[Ege Araç]]|other=<small>at {{flagicon|TUR}} [[:tr: Adana 01 FK|Adana 01]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=TUR|pos=FW|name=[[Ahmed Kutucu]]|other=<small>at {{flagicon|TUR}} [[Rizespor]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=TUR|pos=FW|name=Yalın Dilek|other=<small>at {{flagicon|TUR}} [[Bandırmaspor]] until 30 June 2027</small>}}
+{{Fs player|no=|nat=TUR|pos=FW|name=[[Halil Dervişoğlu]]|other=<small>at {{flagicon|TUR}} [[Gaziantep F.K.|Gaziantep]] until 30 June 2027</small>}}
+{{Fs end}}
+
+===Reserves and Academy squad===
+{{Main|Galatasaray S.K. Football Academy||l1 = Galatasaray S.K. reserves and under 19s squad}}
+
+===Former players===
+{{further|List of Galatasaray S.K. footballers|Category:Galatasaray S.K. footballers}}
+
+====Club captains====
+{{col-begin}}
+{{col-3}}
+{| class="wikitable"
+|-
+|{{Flagicon|BUL}} [[Boris Nikolov (footballer)|Boris Nikolov]]
+|1905–12
+|-
+|{{Flagicon|TUR}} [[Adil Giray (footballer)|Adil Giray]]
+|1920–24
+|-
+|{{Flagicon|TUR}} [[Nihat Bekdik]]
+|1924–36
+|-
+|{{Flagicon|TUR}} [[Gündüz Kılıç]]
+|1936–53
+|-
+|{{Flagicon|TUR}} [[Bülent Eken]]
+|1953–54
+|-
+|{{Flagicon|TUR}} [[Coşkun Özarı]]
+|1954–60
+|-
+|{{Flagicon|TUR}} [[Turgay Şeren]]
+|1960–67
+|-
+|{{Flagicon|TUR}} [[Metin Oktay]]
+|1967–69
+|-
+|{{Flagicon|TUR}} [[Talat Özkarslı]]
+|1969–71
+|}
+{{col-3}}
+{| class="wikitable"
+|-
+|{{Flagicon|TUR}} [[Uğur Köken]]
+|1971–73
+|-
+|{{Flagicon|TUR}} [[Muzaffer Sipahi]]
+|1973–75
+|-
+|{{Flagicon|TUR}} [[Nihat Akbay]]
+|1975–78
+|-
+|{{Flagicon|TUR}} [[Mehmet Oğuz]]
+|1978–79
+|-
+|{{Flagicon|TUR}} [[Gökmen Özdenak]]
+|1979–80
+|-
+|{{Flagicon|TUR}} [[Fatih Terim]]
+|1980–85
+|-
+|{{Flagicon|TUR}} [[Cüneyt Tanman]]
+|1985–91
+|-
+|{{Flagicon|TUR}} [[Erdal Keser]]
+|1991–94
+|-
+|{{Flagicon|TUR}} [[Tugay Kerimoğlu]]
+|1994–95
+|}
+{{col-3}}
+{| class="wikitable"
+|-
+|{{Flagicon|TUR}} [[Bülent Korkmaz]]
+|1995–05
+|-
+|{{Flagicon|TUR}} [[Hakan Şükür]]
+|2005–08
+|-
+|{{Flagicon|TUR}} [[Ümit Karan]]
+|2008–09
+|-
+|{{Flagicon|TUR}} [[Arda Turan]]
+|2009–11
+|-
+|{{Flagicon|TUR}} [[Sabri Sarıoğlu]]
+|2011–14
+|-
+|{{Flagicon|TUR}} [[Selçuk İnan]]
+|2014–20
+|-
+|{{Flagicon|URU}} [[Fernando Muslera]]
+|2020–25
+|-
+|{{Flagicon|ARG}} [[Mauro Icardi]]
+|2025–26
+|-
+|{{Flagicon|TUR}} [[Abdülkerim Bardakcı]]
+|2026-
+|-
+|}
+{{col-end}}
+
+==Staff==
+{{Main|List of Galatasaray S.K. managers}}
+
+===Technical staff===
+{| class="wikitable sortable" style="text-align:center;width:45%;"
+|-
+! style=background:#A32638;color:#FFB300| Position
+! style=background:#A32638;color:#FFB300| Name
+|-
+| Head Coach
+|align=left| {{flagicon|TUR}} [[Okan Buruk]]
+|-
+| rowspan="4" | Assistant Coach
+|align=left| {{flagicon|TUR}} [[İrfan Saraloğlu]]
+|-
+|align=left| {{flagicon|ESP}} [[Ismael García Gómez]]
+|-
+| align="left" |{{flagicon|TUR}} M. Can Mutlu
+|-
+| align="left" |{{flagicon|TUR}} Orhan Atik
+|-
+| rowspan="3" | Goalkeeping Coach
+| align="left" | {{flagicon|TUR}} [[Fadıl Koşutan]]
+|-
+|align=left| {{flagicon|TUR}} [[Can Okuyucu]]
+|-
+| align="left" |{{flagicon|TUR}} Eray İşcan
+|-
+| rowspan="4" |Athletic Performance Coach
+| align="left" | {{flagicon|TUR}} Kaan Arısoy
+|-
+|align=left| {{flagicon|TUR}} Yusuf Köklü
+|-
+|align=left| {{flagicon|TUR}} Gürkan Fuat Demir
+|-
+| align="left" |{{flagicon|TUR}} Vural Durmuş
+|-
+| rowspan="4" | Match and Performance Analyst
+| align="left" | {{flagicon|TUR}} Yılmaz Yüksel
+|-
+|align=left| {{flagicon|TUR}} Serhat Doğan
+|-
+|align=left| {{flagicon|TUR}} Ali Yavuz
+|-
+| align="left" |{{flagicon|TUR}} Furkan Uçar
+|-
+| Administrative Manager
+|align=left| {{flagicon|TUR}} Uğur Yıldız
+|-
+| Scouting and Performance Analysis Manager
+|align=left| {{flagicon|TUR}} Emre Utkucan
+|-
+| rowspan="2" |Team Doctor
+| align="left" | {{flagicon|TUR}} Yener İnce
+|-
+| align="left" |{{flagicon|TUR}} Hakan Çelebi
+|-
+|Media and Communications Manager
+| align="left" |{{flagicon|TUR}} Coşkun Gülbahar
+|-
+|Media Officer
+| align="left" |{{flagicon|TUR}} Egehan Şengül
+|-
+|rowspan=2| Team Translator
+|align=left| {{flagicon|TUR}} Ersan Zeren
+|-
+|align=left| {{flagicon|TUR}} Utku Yurtbil
+|-
+| Dietitian
+|align=left| {{flagicon|TUR}} Mestan Hüseyin Çilekçi
+|-
+| rowspan="4" | Physiotherapist
+|align=left| {{flagicon|TUR}} Mustafa Korkmaz
+|-
+|align=left| {{flagicon|TUR}} Burak Koca
+|-
+|align=left| {{flagicon|TUR}} Samet Polat
+|-
+| align="left" |{{flagicon|TUR}} Erkan Özyılmaz
+|-
+| rowspan="4" | Masseur
+| align="left" | {{flagicon|TUR}} Sedat Peker
+|-
+|align=left| {{flagicon|TUR}} Batuhan Erkan
+|-
+|align=left| {{flagicon|TUR}} Ozan Abaylı
+|-
+| align="left" |{{flagicon|TUR}} Serdal Yılmaz
+|-
+| rowspan="4" | Outfitter
+| align="left" | {{flagicon|TUR}} Hasan Çelik
+|-
+|align=left| {{flagicon|TUR}} Veli Muğlı
+|-
+|align=left| {{flagicon|TUR}} İlyas Gökçe
+|-
+| align="left" |{{flagicon|TUR}} Harun Karakaş
+|}
+{{Fb rs footer|u=29 August 2026|s=[https://www.galatasaray.org/pl/futbol-a-takim-idari-ve-teknik-kadro/46 Futbol A Takım İdari ve Teknik Kadro - GALATASARAY.ORG]|date=August 2026}}
+===Presidents===
+{{Main|List of Galatasaray S.K. presidents}}
+
+{| class="wikitable sortable" style="text-align: left"
+|-
+!|Name
+!|From–to
+|-
+|{{flagicon|Turkey}} [[Faruk Süren]]
+|1996–01
+|-
+|{{flagicon|Turkey}} [[Mehmet Cansun]]
+|2001–02
+|-
+|{{flagicon|Turkey}} [[Özhan Canaydın]]
+|2002–08
+|-
+|{{flagicon|Turkey}} [[Adnan Polat]]
+|2008–11
+|-
+|{{flagicon|Turkey}} [[Ünal Aysal]]
+|2011–14
+|-
+|{{flagicon|Turkey}} [[Duygun Yarsuvat]]
+|2014–15
+|-
+|{{flagicon|Turkey}} [[Dursun Aydın Özbek|Dursun Özbek]]
+|2015–18
+|-
+|{{flagicon|Turkey}} [[Mustafa Cengiz (businessman)|Mustafa Cengiz]]
+|2018–21
+|-
+|{{flagicon|Turkey}} [[Burak Elmas]]
+|2021–22
+|-
+|{{flagicon|Turkey}} [[Dursun Aydın Özbek|Dursun Özbek]]
+|2022–
+|}
+
+==Recent seasons==
+{{Main|List of Galatasaray S.K. seasons}}
+
+{| class="wikitable sortable" style="text-align:center;font-size:86%;"
+|+ Results of league and cup competitions by season
+|-
+!rowspan="2" scope="col"|Season
+!colspan="9"|League
+!colspan="2"|Domestic Cup
+!colspan="2"|[[UEFA#Competitions|Europe]]
+!colspan="2"|Other
+!colspan="2" scope="col"|Top goalscorer(s)<ref>Goals in all competitions are counted.</ref>
+|-
+!Division
+!Pos
+!Pl.
+!W
+!D
+!L
+!GF
+!GA
+!Pts
+!Comp.
+!Result
+!Comp.
+!Result
+!Comp.
+!Result
+!Player(s)
+!Goals
+|-
+!scope="row"|[[2011–12 Galatasaray S.K. season|2011–12]]
+| rowspan="20" |{{sort|00|[[Süper Lig]]}}
+| rowspan="2" bgcolor="gold" |'''{{sort|01|1st}}'''
+|{{sort|00|40}}
+|{{sort|00|25}}
+|{{sort|00|11}}
+|{{sort|00|4}}
+|{{sort|00|78}}
+|{{sort|00|30}}
+|{{sort|00|'''86'''}}
+| rowspan="19" |[[Turkish Cup]]
+|R16
+| colspan="4" |{{sort dash}}
+|{{sort|Selçuk İnan}}
+|13
+|-
+!scope="row"|[[2012–13 Galatasaray S.K. season|2012–13]]
+|{{sort|00|34}}
+|{{sort|00|21}}
+|{{sort|00|8}}
+|{{sort|00|5}}
+|{{sort|00|66}}
+|{{sort|00|35}}
+|{{sort|00|'''71'''}}
+|5R
+| rowspan="4" |[[UEFA Champions League|Champions League]]
+|QF
+| rowspan="6" |[[Turkish Super Cup|Super Cup]]
+| rowspan="2" bgcolor="gold" |'''C'''
+| rowspan="3" |{{sort|Burak Yılmaz}}
+|32
+|-
+!scope="row"|[[2013–14 Galatasaray S.K. season|2013–14]]
+|bgcolor=silver|{{sort|02|2nd}}
+|{{sort|00|34}}
+|{{sort|00|18}}
+|{{sort|00|11}}
+|{{sort|00|5}}
+|{{sort|00|59}}
+|{{sort|00|32}}
+|{{sort|00|'''65'''}}
+| rowspan="4" bgcolor="gold" |'''C'''
+|R16
+|18
+|-
+!scope="row"|[[2014–15 Galatasaray S.K. season|2014–15]]
+| bgcolor="gold"|'''{{sort|01|1st}}'''
+|{{sort|00|34}}
+|{{sort|00|24}}
+|{{sort|00|5}}
+|{{sort|00|5}}
+|{{sort|00|60}}
+|{{sort|00|35}}
+|{{sort|00|'''77'''}}
+| rowspan="2" |GS
+|bgcolor=silver|F
+|22
+|-
+!rowspan="2" scope="row"|[[2015–16 Galatasaray S.K. season|2015–16]]
+|rowspan="2"|{{sort|06|6th}}
+|rowspan="2"|{{sort|00|34}}
+|rowspan="2"|{{sort|00|13}}
+|rowspan="2"|{{sort|00|12}}
+|rowspan="2"|{{sort|00|9}}
+|rowspan="2"|{{sort|00|69}}
+|rowspan="2"|{{sort|00|49}}
+|rowspan="2"|{{sort|00|'''51'''}}
+| rowspan="3" bgcolor="gold" |'''C'''
+| rowspan="3" |{{sort|Lukas Podolski}}
+|rowspan="2"|17
+|-
+|[[UEFA Europa League|Europa League]]
+|R32
+|-
+!scope="row"|[[2016–17 Galatasaray S.K. season|2016–17]]
+|{{sort|04|4th}}
+|{{sort|00|34}}
+|{{sort|00|20}}
+|{{sort|00|4}}
+|{{sort|00|10}}
+|{{sort|00|65}}
+|{{sort|00|40}}
+|{{sort|00|'''64'''}}
+|R16
+| colspan="2" |{{sort dash}}
+|17
+|-
+!scope="row"|[[2017–18 Galatasaray S.K. season|2017–18]]
+| rowspan="3" bgcolor="gold" |'''{{sort|01|1st}}'''
+|{{sort|00|34}}
+|{{sort|00|24}}
+|{{sort|00|3}}
+|{{sort|00|7}}
+|{{sort|00|75}}
+|{{sort|00|33}}
+|{{sort|00|'''75'''}}
+|SF
+|[[UEFA Europa League|Europa League]]
+|2QR
+| colspan="2" |{{sort dash}}
+|{{sort|Bafétimbi Gomis}}
+|32
+|-
+!rowspan="2" scope="row"|[[2018–19 Galatasaray S.K. season|2018–19]]
+|rowspan="2"|{{sort|00|34}}
+|rowspan="2"|{{sort|00|20}}
+|rowspan="2"|{{sort|00|9}}
+|rowspan="2"|{{sort|00|5}}
+|rowspan="2"|{{sort|00|72}}
+|rowspan="2"|{{sort|00|36}}
+|rowspan="2"|{{sort|00|'''69'''}}
+|rowspan="2" bgcolor="gold"|'''C'''
+|[[UEFA Champions League|Champions League]]
+|GS
+| rowspan="3" |[[Turkish Super Cup|Super Cup]]
+|rowspan="2" bgcolor=silver|F
+|rowspan="2"|{{sort|Henry Onyekuru}}
+|rowspan="2"|16
+|-
+|[[UEFA Europa League|Europa League]]
+|R32
+|-
+![[2019–20 Galatasaray S.K. season|2019–20]]
+|{{sort|06|6th}}
+|{{sort|00|34}}
+|{{sort|00|15}}
+|{{sort|00|11}}
+|{{sort|00|8}}
+|{{sort|00|55}}
+|{{sort|00|37}}
+|{{sort|00|'''56'''}}
+| rowspan="2" |QF
+|[[UEFA Champions League|Champions League]]
+|GS
+|bgcolor="gold"|'''C'''
+|{{sort|Adem Büyük}}<hr />{{sort|Radamel Falcao}}
+|11
+|-
+![[2020–21 Galatasaray S.K. season|2020–21]]
+|bgcolor=silver|{{sort|02|2nd}}
+|{{sort|00|40}}
+|{{sort|00|26}}
+|{{sort|00|6}}
+|{{sort|00|8}}
+|{{sort|00|80}}
+|{{sort|00|36}}
+|{{sort|00|'''84'''}}
+|[[UEFA Europa League|Europa League]]
+|PQR
+| colspan="2" rowspan="3" |{{sort dash}}
+|[[Mbaye Diagne (footballer)|Mbaye Diagne]]
+|11
+|-
+!rowspan="2" scope="row"|[[2021–22 Galatasaray S.K. season|2021–22]]
+|rowspan="2"|{{sort|13|13th}}
+|rowspan="2"|{{sort|00|38}}
+|rowspan="2"|{{sort|00|14}}
+|rowspan="2"|{{sort|00|10}}
+|rowspan="2"|{{sort|00|14}}
+|rowspan="2"|{{sort|00|51}}
+|rowspan="2"|{{sort|00|53}}
+|rowspan="2"|{{sort|00|'''52'''}}
+|rowspan="2"|5R
+|[[UEFA Champions League|Champions League]]
+|2QR
+|rowspan="2"|{{sort|Kerem Aktürkoğlu}}
+|rowspan="2"|13
+|-
+|[[UEFA Europa League|Europa League]]
+|R16
+|-
+!scope="row"|[[2022–23 Galatasaray S.K. season|2022–23]]
+| rowspan="5" bgcolor="gold" |'''{{sort|01|1st}}'''
+|{{sort|00|36}}
+|{{sort|00|28}}
+|{{sort|00|4}}
+|{{sort|00|4}}
+|{{sort|00|83}}
+|{{sort|00|27}}
+|{{sort|00|'''88'''}}
+| rowspan="3" |QF
+| colspan="4" |{{sort dash}}
+| rowspan="3" |[[Mauro Icardi]]
+|23
+|-
+!rowspan="2" scope="row"|[[2023–24 Galatasaray S.K. season|2023–24]]
+|rowspan="2"|{{sort|00|38}}
+|rowspan="2"|{{sort|00|33}}
+|rowspan="2"|{{sort|00|3}}
+|rowspan="2"|{{sort|00|2}}
+|rowspan="2"|{{sort|00|92}}
+|rowspan="2"|{{sort|00|26}}
+|rowspan="2"|{{sort|00|'''102'''}}
+|[[UEFA Champions League|Champions League]]
+|GS
+| rowspan="4" |[[Turkish Super Cup|Super Cup]]
+|rowspan="2" bgcolor=gold|'''C'''
+|rowspan="2"|32
+|-
+| rowspan="2" |[[UEFA Europa League|Europa League]]
+| rowspan="2" |KPO
+|-
+!scope="row"|[[2024–25 Galatasaray S.K. season|2024–25]]
+|36
+|30
+|5
+|1
+|91
+|31
+|'''95'''
+|bgcolor="gold"|'''C'''
+|rowspan="2" bgcolor=silver|F
+|rowspan="2"|{{sort|Victor Osimhen}}
+|37
+|-
+!scope="row"|[[2025–26 Galatasaray S.K. season|2025–26]]
+|{{sort|00|34}}
+|{{sort|00|24}}
+|{{sort|00|5}}
+|{{sort|00|5}}
+|{{sort|00|77}}
+|{{sort|00|30}}
+|{{sort|00|'''77'''}}
+|QF
+|[[UEFA Champions League|Champions League]]
+|R16
+|22
+|}
+
+==Youth facilities==
+Galatasaray has one of the most successful youth facilities in Turkey. The Gündüz Kılıç Youth Facilities in [[Florya]] is the center of the department. [[Galatasaray U21]] have won the Turkish Youth League three times.<ref>{{cite web|url=http://www.tff.org/default.aspx?pageID=377 |title=List of Youth League Champions |publisher=Turkish Football Federation |access-date=21 May 2008 |url-status=dead |archive-url=https://web.archive.org/web/20080105175147/http://www.tff.org/default.aspx?pageID=377 |archive-date=5 January 2008 }}</ref>
+
+Galatasaray football academy trains children aged between seven and fifteen. It has 79 locations, including sites in Turkey, [[Australia]], [[Germany]], [[Belgium]] and the [[United Kingdom]].
+
+==Sponsorship==
+Companies that Galatasaray S.K. currently has sponsorship deals with include:<ref>{{cite web|url=https://www.galatasaray.org/sl/galatasaray-sportif-as-bildirimleri/12|title=Galatasaray Sportif AŞ - GALATASARAY.ORG|website=Galatasaray.org|access-date=2 May 2018|archive-date=2 May 2018|archive-url=https://web.archive.org/web/20180502113914/http://galatasaray.org/sl/galatasaray-sportif-as-bildirimleri/12|url-status=live}}</ref>
+{| class="wikitable sortable" style="text-align: center"
+|-
+! Licensee !! Product
+|-
+| [[Puma (brand)|Puma]] || Kit supplier
+|-
+| Rams Global 
+|Stadium name sponsor
+|-
+| Pasifik Holding|| Chest sponsor
+|-
+| Misli 
+|Sleeve sponsor
+|-
+|[[Turkish Airlines]]
+|Sleeve sponsor (European matches)
+|-
+| Reges Elektrik 
+|Shorts sponsor
+|-
+| [[Acıbadem Healthcare Group|Acıbadem]]
+| rowspan="10" |Official sponsor
+|-
+|Bigjoy
+|-
+| [[Diversey Holdings|Diversey]] 
+|-
+| [[Dreame Technology|Dreame]]
+|-
+| [[EA Sports FC]]
+|-
+| [[IFS AB|IFS]]
+|-
+| iGA Pass 
+|-
+| Kale Seyahat 
+|-
+| Sultan 
+|-
+| [[Ülker]]
+|}
+
+==References==
+{{reflist}}
+
+==Further reading==
+* Birand, M. A., & Polat, M. M. (2006). ''Passion that continues for 100 years''. Istanbul: D Yapım. {{OCLC|164788939}}.
+* Turagay, U., Özgün, G., Gökçin, B., Ahunbay (2006). ''17 May: The story of a championship''. Istanbul: D Yapım. {{OCLC|169899400}}.
+* Hasol, D. (2004). ''Dreams/realities in Galatasaray''. Istanbul: Yapı Yayın. {{ISBN|978-975-8599-44-8}}.
+* Tuncay, B. (2003). ''Galatasaray with European Success and Notable Players''.  Yapı Kredi Kü̈ltü̈r Sanat Yayıncılık. {{ISBN|978-975-08-0427-4}}.
+* Yamak, O. (2001). ''Galatasaray: Story of 95 years''. Sinerji. {{OCLC|59287768}}.
+* Çakar, A. (1995). ''90 questions about history of Galatasaray SK''. Cağaloğlu, Istanbul: Demir Ajans Yayınları. {{OCLC|42434622}}.
+* Tekil, S. (1986). ''History of Galatasaray, 1905–1985.'' Galatasaray Spor Kulübü. {{OCLC|25025508}}.
+* Tekil, S. (1983). ''Galatasaray 1905–1982: Memories''. Arset Matbaacılık Koll. Şti. {{OCLC|62614035}}.
+* İsfendiyar, F. (1952). ''History of Galatasaray''. Istanbul: [[Doğan Kardeş]] yayınları. {{OCLC|27753643}}.
+
+== External links ==
+<!--======================== {{No more links}} ============================
+    | PLEASE BE CAUTIOUS IN ADDING MORE LINKS TO THIS ARTICLE. Wikipedia  |
+    | is not a collection of links nor should it be used for advertising. |
+    |                                                                     |
+    |           Excessive or inappropriate links WILL BE DELETED.         |
+    | See [[Wikipedia:External links]] & [[Wikipedia:Spam]] for details.  |
+    |                                                                     |
+    | If there are already plentiful links, please propose additions or   |
+    | replacements on this article's discussion page, or submit your link |
+    | to the relevant category at the Open Directory Project (dmoz.org)   |
+    | and link back to that category using the {{dmoz}} template.         |
+==={{No more links}}=========-->
+* {{Official website}} {{In lang|tr|en}}
+* {{Commons category-inline}}
+
+{{Wikinews category|Galatasaray}}
+{{Galatasaray S.K.}}
+{{Galatasaray S.K. seasons}}
+{{Galatasaray S.K. matches}}
+{{Galatasaray Sports Club}}
+{{Süper Lig}}
+{{Turkish Super Cup}}
+{{Turkish Cup}}
+{{UEFA Super Cup winners}}
+{{UEFA Europa League winners}}
+
+[[Category:1905 establishments in the Ottoman Empire]]
+[[Category:Association football clubs established in 1905]]
+[[Category:Football clubs in Istanbul]]
+[[Category:Galatasaray S.K. (football)|*]]
+[[Category:Galatasaray S.K. (men's football)| ]]
+[[Category:Süper Lig clubs]]
+[[Category:UEFA Europa League winning clubs]]
+[[Category:UEFA Super Cup winning clubs]]
+[[Category:Unrelegated association football clubs]]

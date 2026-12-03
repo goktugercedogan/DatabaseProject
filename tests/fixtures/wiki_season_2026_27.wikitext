@@ -1,0 +1,1451 @@
+{{Short description|69th season of top tier Turkish football league}}
+{{Infobox football league season
+| competition = [[Süper Lig]]
+| season = 2026–27
+| dates = {{nowrap|14 August 2026 – 23 May 2027}}
+| logo = 2026–27 Süper Lig season logo.png
+| caption = 
+| winners = 
+| relegated = 
+| continentalcup1 = [[2027–28 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = 
+| continentalcup2 = [[2027–28 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = 
+| continentalcup3 = [[2027–28 UEFA Conference League|Conference League]]
+| continentalcup3 qualifiers = 
+| league topscorer = [[Gift Orban]]<br>[[Mohamed Salah]]<br>(7 goals each)
+| biggest home win = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}
+| biggest away win = [[Erzurumspor F.K.|Erzurumspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(21 August 2026)}}
+| highest scoring = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Çorum F.K.|Çorum]]<br>{{small|(31 August 2026)}}
+| matches = 81
+| total goals = 235
+| longest wins = [[Beşiktaş J.K.|Beşiktaş]]<br>[[Galatasaray S.K.|Galatasaray]]<br>[[Kocaelispor]]<br>(3 matches)
+| longest unbeaten = [[Galatasaray S.K.|Galatasaray]]<br>[[Kasımpaşa S.K.|Kasımpaşa]]<br>(3 matches)
+| longest winless = [[Konyaspor]]<br>(4 matches)
+| longest losses = [[Konyaspor]]<br>(4 matches)
+| highest attendance = 
+| lowest attendance = 
+| attendance = 
+| average attendance = 
+| prevseason = [[2025–26 Süper Lig|2025–26]]
+| nextseason = ''2027–28''
+| updated = 11 September 2026
+}}
+The '''2026–27 Süper Lig''', officially '''Trendyol Süper Lig Adnan Süvari season''', is the 69th season of the [[Süper Lig]], the highest tier [[Association football|football]] league of [[Turkey]]. It began on 14 August 2026. The season is set to end on 23 May 2027.<ref>{{cite web|access-date=24 March 2026 |date=6 March 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=Profesyonel Liglerde 2026-2027 Sezonu Başlangıç Tarihleri Belli Oldu |url=https://www.tff.org/default.aspx?pageID=204&ftxtID=49875}}<!-- auto-translated from Turkish by Module:CS1 translator --></ref>
+
+This season is named after the former player and coach [[Adnan Süvari]], best known for his career in Göztepe, who died in 1991.
+
+== Teams ==
+Eighteen teams will compete in the league – the top fifteen teams from the [[2025–26 Süper Lig|previous season]] and the three teams promoted from the [[2025–26 TFF 1. Lig|1. Lig]].
+
+===Changes from last season===
+
+==== Relegations ====
+[[Antalyaspor]], [[Kayserispor]] and [[Fatih Karagümrük S.K.|Fatih Karagümrük]] were relegated to the [[2026–27 TFF 1. Lig]].
+
+==== Promotions ====
+[[Erzurumspor F.K.|Erzurumspor]] was promoted to Süper Lig after 5 seasons of absence. [[Amed S.F.K.|Amed]] and [[Çorum F.K.|Çorum]] were promoted to Süper Lig for their first time in their histories.
+
+===Stadiums and locations===
+{{Location map+|Turkey|float=right|width=600|caption=Location of teams in '''2026–27 Süper Lig''' |places=
+{{Location map~|Turkey|lat=41.022829 |long=28.994250 |label='''Istanbul'''|mark=Blue pog.svg|position=top}}
+{{Location map~|Turkey|lat=36.563017 |long=32.014132 |label=[[Alanyaspor]]|position=right}}
+{{Location map~|Turkey|lat=38.007817 |long=39.921826 |label=[[Amed S.F.K.|Amed]]|position=right}}
+{{Location map~|Turkey|lat=40.980133 |long=34.60203  |label=[[Çorum FK|Çorum]]|position=bottom}}
+{{Location map~|Turkey|lat=40.008952 |long=41.201826 |label=[[Erzurumspor F.K.|Erzurumspor]]|position=bottom}}
+{{Location map~|Turkey|lat=37.123544 |long=37.382640 |label=[[Gaziantep F.K.|Gaziantep]]}}
+{{Location map~|Turkey|lat=39.940094 |long=32.845681 |label=[[Gençlerbirliği S.K.|{{nowrap|Gençlerbirliği}}]] |position=top}}
+{{Location map~|Turkey|lat=38.395542 |long=26.976847 |label=[[Göztepe S.K.|Göztepe]]|position=right}}
+{{Location map~|Turkey|lat=40.763684 |long=29.921588 |label=[[Kocaelispor]]|position=right}}
+{{Location map~|Turkey|lat=37.946106 |long=32.488077 |label=[[Konyaspor]]|position=right}}
+{{Location map~|Turkey|lat=41.051529 |long=40.612091 |label=[[Çaykur Rizespor|Rizespor]] |position=right}}
+{{Location map~|Turkey|lat=41.266246 |long=36.339111 |label=[[Samsunspor]]|position=top}}
+{{Location map~|Turkey|lat=40.998783 |long=39.646435 |label=[[Trabzonspor]] |position=left}}
+}}
+
+{{Location map+|Istanbul|float=right|width=600|caption=Clubs located in [[Istanbul]]|places=
+{{Location map~|Istanbul|lat=41.123375 |long=28.808108|label=[[İstanbul Başakşehir F.K.|Başakşehir]] |position=top}}
+{{Location map~|Istanbul|lat=41.040388 |long=28.994284|label=[[Beşiktaş J.K.|Beşiktaş]] |position=right}}
+{{Location map~|Istanbul|lat=40.996567 |long=28.832119|label=[[Eyüpspor]] |position=bottom}}
+{{Location map~|Istanbul|lat=40.987325 |long=29.037956|label=[[Fenerbahçe S.K. (football)|Fenerbahçe]]|position=bottom}}
+{{Location map~|Istanbul|lat=41.104621 |long=28.991161|label=[[Galatasaray S.K. (football)|Galatasaray]] |position=right}}
+{{Location map~|Istanbul|lat=41.033646 |long=28.964778|label=[[Kasımpaşa S.K.|Kasımpaşa]] |position=left}}
+}}
+
+''Note: Table lists in alphabetical order.''
+
+{| class="wikitable sortable" style="text-align: center;"
+! Team
+! Home city/borough
+! Home province
+! Stadium
+! Capacity
+|-
+| align=left| [[Alanyaspor]]
+| [[Alanya]]
+| [[Antalya Province|Antalya]]
+| align=left| [[Alanya Oba Stadium]]
+| 9,789<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=2700|title=GAİN PARK STADYUMU|language=tr|publisher=TFF|access-date= 1 July 2025}}</ref>
+|- 
+| align=left| [[Amed S.F.K.|Amed]]
+| [[Diyarbakır]]
+| rowspan="1" | [[Diyarbakır Province|Diyarbakır]]
+| align=left| [[Diyarbakır Stadium]]
+| 30,480
+|-
+| align=left| [[İstanbul Başakşehir F.K.|Başakşehir]]
+| [[Başakşehir]]
+| rowspan="2" | [[Istanbul]]
+| align=left| [[Başakşehir Fatih Terim Stadium]]
+| 17,067<ref name="Stadiums_2025-26">{{#invoke:cite|web|title=Süper Lig ekipleri, yeni sezonda 17 farklı statta maça çıkacak |url=https://t24.com.tr/haber/super-lig-ekipleri-yeni-sezonda-17-farkli-statta-maca-cikacak,1247566 |accessdate=1 July 2025 |website=t24.com}}</ref>
+|-
+| align=left| [[Beşiktaş J.K.|Beşiktaş]]
+| [[Beşiktaş]]
+| align=left| [[Beşiktaş Stadium|Tüpraş Stadium]]
+| 42,684<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=6097|title=BEŞİKTAŞ PARK|language=tr|publisher=TFF|access-date=21 August 2026}}</ref>
+|-
+| align=left| [[Çorum F.K.|Çorum]]
+| [[Çorum]]
+| [[Çorum Province|Çorum]]
+| align=left|[[Çorum City Stadium]]
+| 13,119<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageID=394&stadID=6898|title=Çorum Şehir Stadyumu|language=tr|publisher=TFF|access-date= 21 August 2026}}</ref>
+|-
+| align=left| [[Erzurumspor F.K.|Erzurumspor]]
+| [[Erzurum]]
+| rowspan="1" |[[Erzurum Province|Erzurum]]
+| align=left| [[Kazım Karabekir Stadium]]
+| 20,347
+|-
+| align=left| [[Eyüpspor]]
+| [[Eyüpsultan]]
+| rowspan="3" |[[Istanbul]]
+| align=left| [[Esenyurt Necmi Kadıoğlu Stadium]]
+| 4,274<ref name="esenyurt">{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=5372|title=ESENYURT NECMİ KADIOĞLU STADI|language=tr|publisher=TFF|access-date=12 October 2026}}</ref>
+|- 
+| align=left| [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+| [[Kadıköy]]
+| align=left| [[Şükrü Saracoğlu Stadium|Chobani Stadium]]
+| 47,911<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageID=394&stadID=86|title=CHOBANI STADYUMU FB ŞÜKRÜ SARACOĞLU SPOR KOMPLEKSİ|language=tr|publisher=TFF|access-date=21 August 2026}}</ref>
+|-
+| align=left| [[Galatasaray S.K. (football)|Galatasaray]]
+| [[Sarıyer]]
+| align=left| [[Rams Park]]
+| 53,387<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=5018|title=ALİ SAMİ YEN SPOR KOMPLEKSİ RAMS PARK|language=tr|publisher=TFF|access-date=21 August 2026}}</ref>
+|-
+| align=left| [[Gaziantep F.K.|Gaziantep]]
+| [[Gaziantep]]
+| [[Gaziantep Province|Gaziantep]]
+| align=left| [[Gaziantep Stadium]]
+| 30,320<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=6215|title=GAZİANTEP STADYUMU|language=tr|publisher=TFF|access-date=21 August 2026}}</ref>
+|-
+| align=left| [[Gençlerbirliği S.K.|Gençlerbirliği]]
+| [[Yenimahalle, Ankara|Yenimahalle]]
+| [[Ankara Province|Ankara]]
+| align=left| [[Eryaman Stadium]]
+| align="center"| 20,672<ref name="Stadiums_2025-26" />
+|-
+| align=left| [[Göztepe S.K.|Göztepe]]
+| [[Göztepe, Konak|Göztepe]]
+| [[İzmir Province|İzmir]]
+| align=left| [[Gürsel Aksel Stadium]]
+| align=center| 23,376<ref name="Stadiums_2025-26" />
+|-
+| align=left| [[Kasımpaşa S.K.|Kasımpaşa]]
+| [[Kasımpaşa, Beyoğlu|Kasımpaşa]]
+| [[Istanbul]]
+| align=left| [[Recep Tayyip Erdoğan Stadium]]
+| 13,797<ref name="recep">{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=103|title=RECEP TAYYİP ERDOĞAN STADYUMU|language=tr|publisher=TFF|access-date=21 August 2026}}</ref>
+|-
+| align=left| [[Kocaelispor]]
+| [[İzmit]]
+| [[Kocaeli Province|Kocaeli]]
+| align=left| [[Kocaeli Stadium]]
+| 34,829<ref>{{#invoke:cite|web|title=YILDIZ ENTEGRE KOCAELİ STADYUMU |url=https://www.tff.org/Default.aspx?pageID=394&stadID=6564 |website=tff.org |publisher=Turkish Football Federation |access-date=21 August 2026 |language=tr}}</ref>
+|-
+| align=left| [[Konyaspor]]
+| [[Konya]]
+| [[Konya Province|Konya]]
+| align=left| [[Konya Metropolitan Municipality Stadium]]
+| 41,135<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=5754|title=MEDAŞ KONYA BÜYÜKŞEHİR STADYUMU|language=tr|publisher=TFF|access-date= 21 August 2026}}</ref>
+|-
+| align=left| [[Çaykur Rizespor|Rizespor]]
+| [[Rize]]
+| [[Rize Province|Rize]]
+| align=left| [[Rize City Stadium]]
+| 14,879<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=3809|title=ÇAYKUR DİDİ|language=tr|publisher=TFF|access-date= 21 August 2026}}</ref>
+|-
+| align=left| [[Samsunspor]]
+| [[Samsun]]
+| [[Samsun Province|Samsun]]
+| align=left| [[Samsun 19 Mayıs Stadium]]
+| 34,346<ref name="Stadiums_2025-26" />
+|-
+| align=left| [[Trabzonspor]]
+| [[Trabzon]]
+| [[Trabzon Province|Trabzon]]
+| align=left| [[Şenol Güneş Sports Complex|Papara Park]]
+| 41,061<ref>{{#invoke:cite|web|url=https://www.tff.org/Default.aspx?pageId=394&stadId=6219|title=PAPARA PARK|language=tr|publisher=TFF|access-date= 21 August 2026}}</ref>
+|}
+
+{{NoteFoot}}
+
+=== Personnel and kits ===
+{| class="wikitable sortable" style="text-align: left;"
+!rowspan="2"| Team
+!rowspan="2"| Manager
+!rowspan="2"| Captain
+!rowspan="2"| Kit manufacturer
+!colspan="2"| Shirt sponsors
+|-
+!Chest
+!Other(s){{0}}
+|-
+| Alanyaspor
+| {{nowrap|{{#invoke:flag|icon|POR}} [[João Pereira (footballer, born 1984)|João Pereira]]}}
+| {{nowrap|{{#invoke:flag|icon|KOS}} [[Fidan Aliti]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Puma (brand)|Puma]]
+| ''None''
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Corendon Airlines]]
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Amed
+| {{nowrap|{{#invoke:flag|icon|KOS}} [[Besnik Hasi]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Mehmet Yeşil]]}}
+| {{nowrap|{{#invoke:flag|icon|USA}} [[Nike, Inc.|Nike]]
+| Otostore / Azel İnşaat / Plaza Hotel / İçkale Yapı / Sur Beton
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' [[Amed S.F.K.|Amedstore]]
+* '''Back:''' Nil Yapı
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Başakşehir
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Nuri Şahin]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Ömer Ali Şahiner]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Puma (brand)|Puma]]
+| Todini Costruzioni / [[Turkish Airlines]] (in European matches)
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Homend
+* '''Back:''' YKT Filo Kiralama
+* '''Sleeves:''' Doğa Sigorta
+* '''Shorts:''' ''None''
+* '''Socks:''' Bolero Socks
+}}
+}}
+|-
+| Beşiktaş
+| {{nowrap|{{#invoke:flag|icon|ITA}} [[Vincenzo Italiano]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Orkun Kökçü]]}}
+| {{nowrap|{{#invoke:flag|icon|USA}} [[Nike, Inc.|Nike]]
+| [[Beko]]
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Cabir Yapı
+* '''Back:''' Tera Yatırım Holding
+* '''Sleeves:''' Misli
+* '''Shorts:''' [[Cola Turka]]
+* '''Socks:''' [[Beşiktaş J.K.|BJKtalk]]
+}}
+}}
+|-
+| Çorum
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Burak Yılmaz]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Ferhat Yazgan]]}}
+| {{nowrap|{{#invoke:flag|icon|ESP}} [[Joma]]
+| ARCA Aero
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' ''None''
+* '''Back:''' Balkar İnşaat
+* '''Sleeves:''' Gdh
+* '''Shorts:''' Lotus
+* '''Socks:''' Asya İklimlendirme
+}}
+}}
+|-
+| Erzurumspor
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Serkan Özbalta]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Eren Tozlu]]}}
+| {{nowrap|{{#invoke:flag|icon|ENG}} [[Umbro]]
+| Aşkale Çimento / Gür Group Yapı İnşaat
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Gür Group Yapı İnşaat / Aşkale Çimento
+* '''Back:''' Palen Doğalgaz
+* '''Sleeves:''' Rexoil Lubricants 
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Eyüpspor
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Mustafa Dalcı]]}}
+| {{nowrap|{{#invoke:flag|icon|BRA}} [[Lucas Calegari]]}}
+| {{nowrap|{{#invoke:flag|icon|USA}} [[Nike, Inc.|Nike]]
+| ''None''
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' ''None''
+* '''Back:''' Fuzul Holding
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Fenerbahçe
+| {{flagicon|TUR}} [[Emre Belözoğlu]]
+| {{nowrap|{{#invoke:flag|icon|SVK}} [[Milan Škriniar]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Adidas]]
+| [[Koç Holding|Otokoç]] / [[Chobani]] (in European matches)
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' [[Acıbadem Healthcare Group|Acıbadem]]
+* '''Back:''' [[Ülker|Halley]]
+* '''Sleeves:''' Nesine, Cabir Holding
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Galatasaray
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Okan Buruk]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Abdülkerim Bardakcı]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Puma (brand)|Puma]]
+| Pasifik Holding
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' Sürat Kargo, Misli / [[Turkish Airlines]] (in European matches)
+* '''Shorts:''' Reges Elektrik
+* '''Socks:''' Port Filo
+}}
+}}
+|-
+| Gaziantep
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Orhan Ak]]}}
+| {{nowrap|{{#invoke:flag|icon|ROU}} [[Alexandru Maxim]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Adidas]]
+| ''None''
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Arıkan Group
+* '''Back:''' Köksan
+* '''Sleeves:''' Mahmood Coffee
+* '''Shorts:''' ''None''
+* '''Socks:''' Gbb Enerji
+}}
+}}
+|-
+| Gençlerbirliği
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Bernd Storck]]}}
+| {{nowrap|{{#invoke:flag|icon|GRE}} [[Dimitrios Goutas]]}}
+| {{nowrap|{{#invoke:flag|icon|USA}} [[Nike, Inc.|Nike]]
+| Cajun Corner / Anadolu Hotels / Oyman / ANLOG Lojistik / Zarif Altyapı
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' MAD Parfumeur / Agaya Hotels / Şenler Grup / Özbek Geoteknik / Atarlar Grup
+* '''Back:''' Bordo 145
+* '''Sleeves:''' Cajun Corner
+* '''Shorts:''' Florya Holding
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Göztepe
+| {{nowrap|{{#invoke:flag|icon|BUL}} [[Stanimir Stoilov]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Ogün Bayrak]]}}
+| {{nowrap|{{#invoke:flag|icon|ENG}} [[Umbro]]
+| Euroil
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Solares
+* '''Back:''' Bi'Talih
+* '''Sleeves:''' tatilsepeti, Osmanlı Yatırım
+* '''Shorts:''' [[Talanx|HDI Sigorta]], Pasha Group
+* '''Socks:''' EMOT Hastanesi
+}}
+}}
+|-
+| Kasımpaşa
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Emre Belözoğlu]]}}
+| {{nowrap|{{#invoke:flag|icon|BIH}} [[Haris Hajradinović]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Adidas]]
+| [[Aksa Power Generation|Aksa]]
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Reges Enerji
+* '''Back:''' Safi Çimento
+* '''Sleeves:''' Maki Filo, Bizigo
+* '''Shorts:''' YKT Filo Kiralama
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Kocaelispor
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Selçuk İnan]]}}
+| {{nowrap|{{#invoke:flag|icon|CRO}} [[Bruno Petkovic]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Adidas]]
+| Safiport
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' TURKA Araç Muayene
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Hyundai Motor Company|Hyundai]]
+* '''Shorts:''' Nuh Çimento
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Konyaspor
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[İlhan Palut]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Adil Demirbağ]]}}
+| {{nowrap|{{#invoke:flag|icon|DEN}} [[Hummel International|Hummel]]
+| Tümosan
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Teksin Konteyner
+* '''Back:''' Atiker
+* '''Sleeves:''' Torku
+* '''Shorts:''' Rey Organic, Pasha Group
+* '''Socks:''' Mci Tool
+}}
+}}
+|-
+| Rizespor
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Recep Uçar]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Taylan Antalyalı]]}}
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Adidas]]
+| [[Çaykur]]
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' ''None''
+* '''Back:''' Ricosta Hotel
+* '''Sleeves:''' Didi Soğuk Çay
+* '''Shorts:''' Didi Soğuk Çay
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| Samsunspor
+| {{nowrap|{{#invoke:flag|icon|CRO}} [[Nenad Bjelica]]}}
+| {{nowrap|{{#invoke:flag|icon|TUR}} [[Emre Kılınç]]}}
+| {{nowrap|{{#invoke:flag|icon|DEN}} [[Hummel International|Hummel]]
+| CoreX Holding
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' ''None''
+* '''Back:''' Yılport
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+* '''Socks:''' Sarıyer Kola
+}}
+}}
+|-
+| Trabzonspor
+| {{nowrap|{{#invoke:flag|icon|GER}} [[Thomas Reis]]}}
+| {{nowrap|{{#invoke:flag|icon|MNE}} [[Stefan Savić]]}}
+| {{nowrap|{{#invoke:flag|icon|ESP}} [[Joma]]
+| Papara
+| {{#invoke:collapsible list|main|{{smalldiv|
+* '''Side:''' Reges Enerji
+* '''Back:''' Onvo
+* '''Sleeves:''' Yıldız Entegre, [[QNB Group|QNB]]
+* '''Shorts:''' YKT Filo Kiralama
+* '''Socks:''' ''None''
+}}
+}}
+|}
+
+;Notes
+*[[Adidas]] is the official ball supplier for [[Süper Lig]].<ref>{{cite web |url=https://www.footyheadlines.com/2026/05/super-lig-26-27-ball.html#google_vignette |title=Süper Lig 26-27 Ball Leaked |date=28 May 2026 |work=Footy Headlines |access-date=14 June 2026}}</ref>
+*[[Hummel International|Hummel]] is the official sponsor of the Referee's Committee of the [[Turkish Football Federation]].
+
+=== Managerial changes ===
+{| class="wikitable sortable"
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in the table
+!Incoming manager
+!Date of appointment
+|-
+|[[Amed S.F.K.|Amed]]
+|{{flagicon|TUR}} [[Sertaç Küçükbayrak]]
+| rowspan="2" |End of interim spell
+|2 May 2026<ref>{{Cite web |date=27 April 2025 |title=Amed Sportif Faaliyetler, teknik direktör Sertaç Küçükbayrak ile anlaştı |url=https://www.dha.com.tr/spor/amed-sportif-faaliyetler-teknik-direktor-sertac-kucukbayrak-ile-anlasti-2862445 |website=www.dha.com.tr |language=tr}}</ref>
+|rowspan=4|''Pre-season''
+|{{flagicon|KOS}} [[Besnik Hasi]]
+|10 June 2026<ref>{{cite web|url=https://www.amedspor.com.tr/news/besnik-hasi-amedsporda|title=Besnik Hasi Amedspor’da|publisher=[[Amed S.F.K.]]|date=10 June 2026|access-date=9 July 2026|language=tr|archive-date=13 July 2026|archive-url=https://web.archive.org/web/20260713220708/https://www.amedspor.com.tr/news/besnik-hasi-amedsporda|url-status=live}}</ref>
+|-
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagicon|TUR}} [[Zeki Murat Göle]]
+|17 May 2026<ref>{{Cite web |date=29 April 2025 |title=Fenerbahçe will face Gençlerbirliği with Zeki Murat Göle. |url=https://en.haberler.com/fenerbahce-will-face-genclerbirligi-with-zeki-18993105/ |website=en.haberler.com}}</ref>
+|{{flagicon|TUR}} [[İsmail Kartal]]
+|18 June 2026<ref>{{cite web|url=https://www.fenerbahce.org/haberler/futbol/2026/6/kalbinizin-attigi-yerdesiniz|title=KALBİNİZİN ATTIĞI YERDESİNİZ|publisher=[[Fenerbahçe S.K.]]|date=18 June 2026|access-date=18 June 2026|language=tr|archive-date=18 June 2026|archive-url=https://web.archive.org/web/20260618150812/https://www.fenerbahce.org/haberler/futbol/2026/6/kalbinizin-attigi-yerdesiniz|url-status=live}}</ref>
+|-
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagicon|TUR}} [[Sergen Yalçın]]
+| rowspan="4" |Mutual consent
+|18 May 2026<ref>{{Cite web |date=18 May 2025 |title=Besiktas parts ways with coach Sergen Yalcin after disappointing season |url=https://www.turkiyetoday.com/sports/besiktas-parts-ways-with-coach-sergen-yalcin-after-disappointing-season-3220205 |website=turkiyetoday.com |access-date=6 June 2026 |archive-date=19 May 2026 |archive-url=https://web.archive.org/web/20260519112659/https://www.turkiyetoday.com/sports/besiktas-parts-ways-with-coach-sergen-yalcin-after-disappointing-season-3220205 |url-status=live }}</ref>
+|{{flagicon|ITA}} [[Vincenzo Italiano]]
+|5 June 2026<ref>{{Cite web |date=5 June 2025 |title=Besiktas appoints Vincezo Italiano as head coach on two year contract |url=https://www.turkiyetoday.com/sports/besiktas-appoints-vincezo-italiano-as-head-coach-on-two-year-contract-3221421 |website=turkiyetoday.com}}</ref>
+|-
+|[[Eyüpspor]]
+|{{flagicon|TUR}} [[Atila Gerin]]
+|9 June 2026<ref>{{Cite web |date=9 June 2026 |title=Eyüpspor, teknik direktör Atila Gerin'e veda etti! İşte yeni takımı |url=https://www.ntvspor.net/foto-galeri/eyupspor-teknik-direktor-atila-gerine-veda-etti-iste-yeni-takimi-424183 |website=www.ntvspor.net |language=tr |access-date=10 June 2026 |archive-date=9 June 2026 |archive-url=https://web.archive.org/web/20260609120807/https://www.ntvspor.net/foto-galeri/eyupspor-teknik-direktor-atila-gerine-veda-etti-iste-yeni-takimi-424183 |url-status=live }}</ref>
+|{{flagicon|TUR}} [[Özhan Pulat]]
+|29 June 2026<ref>{{cite web|url=https://www.aa.com.tr/tr/spor/eyupsporda-teknik-direktorluge-ozhan-pulat-getirildi/3981439|title=Eyüpspor'da teknik direktörlüğe Özhan Pulat getirildi|publisher=[[Anadolu Agency]]|date=29 June 2026|access-date=9 July 2026|language=tr|archive-date=14 July 2026|archive-url=https://web.archive.org/web/20260714125118/https://www.aa.com.tr/tr/spor/eyupsporda-teknik-direktorluge-ozhan-pulat-getirildi/3981439|url-status=live}}</ref>
+|-
+|[[Gaziantep F.K.|Gaziantep]]
+|{{flagicon|ROU}} [[Mirel Rădoi]]
+|31 August 2026<ref>{{Cite web |date=1 September 2026 |title=Gaziantep FK'de Mirel Radoi dönemi 132 gün sürdü |url=https://www.trtspor.com.tr/haber/futbol/gaziantep-fkde-mirel-radoi-donemi-132-gun-surdu-32899752 |website=www.trtspor.com.tr |language=tr |access-date=4 September 2026 |archive-date= |archive-url= |url-status= }}</ref>
+|13th
+|{{flagicon|TUR}} [[Orhan Ak]]
+|4 September 2026
+|-
+| rowspan="2" |[[Trabzonspor]]
+|{{flagicon|TUR}} [[Fatih Tekke]]
+|1 September 2026<ref>{{Cite web |date=1 September 2026 |title=Trabzonspor'da Fatih Tekke ile yollar ayrıldı |url=https://www.trtspor.com.tr/haber/futbol/trabzonsporda-fatih-tekke-ile-yollar-ayrildi-32903751 |website=www.trtspor.com.tr |language=tr |access-date=4 September 2026 |archive-date= |archive-url= |url-status= }}</ref>
+|11th
+|{{flagicon|TUR}} [[Hüseyin Çimşir]] (interim)
+|1 September 2026
+|-
+|{{flagicon|TUR}} [[Hüseyin Çimşir]] (interim)
+|End of interim spell
+|17 September 2026
+|9th
+|{{flagicon|GER}} [[Thomas Reis]]
+|17 September 2026
+|-
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagicon|TUR}} [[İsmail Kartal]]
+|Resigned
+|27 October 2026
+|5th
+|{{flagicon|NED}} [[Dirk Kuyt]] (interim)
+|28 October 2026<ref>{{Cite web |date=28 October 2026 |title=Kamuoyuna Duyuru |url=https://www.fenerbahce.org/haberler/futbol/2026/10/kamuoyuna-duyuru |url-status=live |website=[[Fenerbahçe S.K.]]}}</ref>
+|}
+
+==Foreign players==
+All clubs can register foreign players up to 14 players, including U23 players (born in 2003 or after). Players with Turkish descent who were born in other countries do not count as foreign players.
+
+*Player names in '''bold''' indicate the player was registered during the mid-season transfer window.
+*Player names in ''italics'' were out of the squad or left the club within the season, after the pre-season transfer window, or in the mid-season transfer window, and at least had one appearance.
+
+{| class="wikitable sticky-table-row1 sticky-table-col1" style="font-size:85%;" 
+|-
+! Team
+! {{nowrap|Player 1}}
+! {{nowrap|Player 2}}
+! {{nowrap|Player 3}}
+! {{nowrap|Player 4}}
+! {{nowrap|Player 5}}
+! {{nowrap|Player 6}}
+! {{nowrap|Player 7}}
+! {{nowrap|Player 8}}
+! {{nowrap|Player 9}}
+! {{nowrap|Player 10}}
+! {{nowrap|Player 11}}
+! {{nowrap|Player 12}}
+! {{nowrap|U23 players}}
+! {{nowrap|Unregistered players}}
+! {{nowrap|Former players}}
+|-
+| Alanyaspor
+| {{flagicon|Brazil}} [[Paulo Victor (footballer, born 1987)|Paulo Victor]]
+| {{flagicon|Cameroon}} [[Iván Cédric]]
+| {{flagicon|Congo}} [[Gaius Makouta]]
+| {{flagicon|DR Congo}} [[Meschak Elia]]
+| {{flagicon|Kosovo}} [[Fidan Aliti]]
+| {{flagicon|Kosovo}} [[Florent Hadergjonaj]]
+| {{flagicon|Portugal}} [[Nuno Lima]]
+| {{flagicon|Romania}} [[Ianis Hagi]]
+| {{flagicon|South Korea}} [[Hwang Ui-jo]]
+| {{flagicon|Spain}} [[Paolo Fernandes]]
+|
+|
+| {{flagicon|Angola}} [[Maestro (footballer)|Maestro]]<br>{{flagicon|Brazil}} [[Ruan (footballer, born 2005)|Ruan]]<br>{{flagicon|Ivory Coast}} [[Arouna Soro]]<br>{{flagicon|Tunisia}} [[Omar Ben Ali]]
+|
+| 
+|-
+| Amedspor
+| {{flagicon|Israel}} [[Dia Saba]]
+| {{flagicon|Ivory Coast}} [[Alban Lafont]]
+| {{flagicon|Kosovo}} [[Ermal Krasniqi]]
+| {{flagicon|Kosovo}} [[Lumbardh Dellova]]
+| {{flagicon|Madagascar}} [[Rayan Raveloson]]
+| {{flagicon|Nigeria}} [[Gift Orban]]
+| {{flagicon|Nigeria}} [[Yira Sor]]
+| {{flagicon|Scotland}} [[David Bates (footballer)|David Bates]]
+| {{flagicon|Senegal}} [[Mbaye Diagne (footballer)|Mbaye Diagne]]
+| {{flagicon|Switzerland}} [[Samuel Ballet]]
+| 
+|
+| {{flagicon|Comoros}} [[Rayan Lutin]]<br>{{flagicon|Guinea}} [[Amadou Cissé (footballer, born 2006)|Amadou Cissé]]
+|
+| 
+|-
+| Başakşehir
+| {{flagicon|Bosnia and Herzegovina}} [[Edin Višća]]
+| {{flagicon|Cameroon}} [[Olivier Kemen]] 
+| {{flagicon|Croatia}} [[Ivan Brnić]]
+| {{flagicon|Denmark}} [[Andreas Skov Olsen]]
+| {{flagicon|Germany}} [[Davie Selke]]
+| {{flagicon|Ghana}} [[Jerome Opoku]]
+| {{flagicon|Ivory Coast}} [[Christopher Opéri]]
+| {{flagicon|Poland}} [[Jakub Kałuziński]]<ref name="u23" />
+| {{flagicon|Poland}} [[Michał Karbownik]]
+| {{flagicon|Senegal}} [[Ousseynou Ba]]
+| {{flagicon|Uzbekistan}} [[Eldor Shomurodov]]
+|
+| {{flagicon|Georgia}} [[Saba Kharebashvili]]<br>{{flagicon|Uzbekistan}} [[Abbosbek Fayzullaev]]
+|
+|
+|-
+| Beşiktaş
+| {{flagicon|Benin}} [[Junior Olaitan]]<ref name="u23">{{#invoke:cite|web|title=TFF, yeni yabancı kuralını açıkladı - 2026-2027 sezonunun yabancı oyuncu sistemi belli oldu |url=https://www.transfermarkt.com.tr/tff-yeni-yabanci-kuralini-acikladi-2026-2027-sezonunun-yabanci-oyuncu-sistemi-belli-oldu/view/news/479806 |accessdate=16 September 2026 |website=transfermarkt.com.tr}}</ref>
+| {{flagicon|Belgium}} [[Leandro Trossard]]
+| {{flagicon|Czechia}} [[Václav Černý (footballer)|Václav Černý]]
+| {{flagicon|Germany}} [[Alexander Nübel]]
+| {{flagicon|Ivory Coast}} [[Emmanuel Agbadou]]
+| {{flagicon|Kosovo}} [[Milot Rashica]]
+| {{flagicon|Nigeria}} [[Wilfred Ndidi]]
+| {{flagicon|Panama}} [[Michael Amir Murillo]]
+| {{flagicon|Portugal}} [[Tiago Djaló]]
+| {{flagicon|Serbia}} [[Dušan Vlahović]]
+| {{flagicon|South Korea}} [[Oh Hyeon-gyu]]
+|
+| {{flagicon|Ivory Coast}} [[Kassoum Ouattara]]<br>{{flagicon|Italy}} [[Fabio Miretti]]<br>{{flagicon|Netherlands}} [[Ernest Poku]]
+|
+| 
+|-
+| Çaykur Rizespor
+| {{flagicon|Albania}} [[Qazim Laçi]]
+| {{flagicon|Bosnia and Herzegovina}} [[Dal Varešanović]]
+| {{flagicon|Gambia}} [[Ali Sowe]]
+| {{flagicon|Hungary}} [[Attila Mocsi]]
+| {{flagicon|Italy}} [[Gennaro Borrelli]]
+| {{flagicon|Ivory Coast}} [[Yahia Fofana]]
+| {{flagicon|Mali}} [[Modibo Sagnan]]
+| {{flagicon|Nigeria}} [[Ibrahim Olawoyin]]
+| {{flagicon|Romania}} [[Valentin Mihăilă]]
+| 
+|
+|
+| {{flagicon|France}} [[Siaka Bakayoko]]<br>{{flagicon|France}} [[Zakaria Ariss]]<br>{{flagicon|Mali}} [[Moussa Diakité (footballer, born 2003)|Moussa Diakité]]<br>{{flagicon|Romania}} [[Iustin Doicaru]]<br>{{flagicon|Scotland}} [[Adedire Mebude]]
+| {{flagicon|Uzbekistan}} [[Husniddin Aliqulov]]
+| {{flagicon|Senegal}} ''[[Mame Mor Faye]]''
+|-
+| Çorum
+| {{flagicon|Albania}} [[Ylber Ramadani]]
+| {{flagicon|Angola}} [[Fredy (footballer, born 1990)|Fredy]]
+| {{flagicon|Brazil}} [[Marcos Felipe]]
+| {{flagicon|Croatia}} [[Hrvoje Smolčić]]
+| {{flagicon|Greece}} [[Alexandros Kyziridis]]
+| {{flagicon|Ivory Coast}} [[Mohamed Diomande]]
+| {{flagicon|Norway}} [[Markus Karlsbakk]]
+| {{flagicon|Portugal}} [[Alexandre Penetra]]
+| {{flagicon|Senegal}} [[Mame Thiam]]
+| {{flagicon|Venezuela}} [[Jesús Ramírez (Venezuelan footballer)|Jesús Ramírez]]
+|
+| 
+| {{flagicon|Bosnia and Herzegovina}} [[Ermin Mahmić]]<br>{{flagicon|Germany}} [[Youssoufa Moukoko]]<br>{{flagicon|Romania}} [[Andrei Borza]]
+|
+| 
+|-
+| Erzurumspor
+| {{flagicon|Belgium}} [[Brandon Baiye]]
+| {{flagicon|Bosnia and Herzegovina}} [[Nihad Mujakić]]
+| {{flagicon|Chile}} [[Martín Rodríguez (footballer, born 1994)|Martín Rodríguez]]
+| {{flagicon|Croatia}} [[Matija Orbanić]]
+| {{flagicon|Georgia}} [[Guram Giorbelidze]]
+| {{flagicon|Ghana}} [[Elisha Owusu]]
+| {{flagicon|Ireland}} [[Festy Ebosele]]
+| {{flagicon|Ivory Coast}} [[Ibrahim Diabate]]
+| {{flagicon|Kosovo}} [[Amar Gërxhaliu]]
+| {{flagicon|Portugal}} [[Miguel Cardoso (footballer, born 1994)|Miguel Cardoso]]
+| {{flagicon|Suriname}} [[Gyrano Kerk]]
+|
+| {{flagicon|Azerbaijan}} [[Nariman Akhundzade]]<br>{{flagicon|Ghana}} [[Lawrence Agyekum]]
+| 
+| {{flagicon|Brazil}} ''[[Fernando Andrade]]'' 
+|-
+| Eyüpspor
+| {{flagicon|Congo}} [[Chandrel Massanga]]
+| {{flagicon|France}} [[Bilal Boutobba]]
+| {{flagicon|France}} [[Charles-André Raux-Yao]]
+| {{flagicon|France}} [[Lenny Pintor]]
+| {{flagicon|Italy}} [[Simone Giordano]]
+| {{flagicon|Morocco}} [[Abdelhamid Sabiri]]
+| {{flagicon|Morocco}} [[Jawad El Yamiq]]
+| {{flagicon|Poland}} [[Konrad Michalak]]
+| {{flagicon|Romania}} [[Horațiu Moldovan]]
+| {{flagicon|Scotland}} [[Zak Jules]]
+|
+|
+| {{flagicon|Cape Verde}} [[David Costa (footballer, born 2004)|David Costa]]<br>{{flagicon|Ivory Coast}} [[Christ Sadia]]<br>{{flagicon|Nigeria}} [[Ahmed Abdullahi (footballer)|Ahmed Abdullahi]]<br>{{flagicon|Senegal}} [[Diabel Ndoye]]
+| {{flagicon|Senegal}} [[Abdou Khadre Sy]]
+| {{flagicon|Brazil}} ''[[Lucas Calegari]]''
+|-
+| Fenerbahçe
+| {{flagicon|Belgium}} [[Romelu Lukaku]]
+| {{flagicon|Brazil}} [[Ederson (footballer, born 1993)|Ederson]]
+| {{flagicon|England}} [[Archie Brown (footballer)|Archie Brown]]<ref name="u23" />
+| {{flagicon|England}} [[Mason Greenwood]]
+| {{flagicon|France}} [[Mattéo Guendouzi]]
+| {{flagicon|France}} [[N'Golo Kanté]]
+| {{flagicon|Kosovo}} [[Vedat Muriqi]]
+| {{flagicon|Mali}} [[Dorgeles Nene]]<ref name="u23" />
+| {{flagicon|Netherlands}} [[Nathan Aké]]
+| {{flagicon|Portugal}} [[Nélson Semedo]]
+| {{flagicon|Slovakia}} [[Milan Škriniar]]
+| {{flagicon|Spain}} [[Marco Asensio]]
+| {{flagicon|Ghana}} [[Kojo Peprah Oppong]]<br>{{flagicon|Serbia}} [[Ognjen Mimović]]
+| {{flagicon|Netherlands}} [[Jayden Oosterwolde]]<br>{{flagicon|Senegal}} [[Abdou Aziz Fall]]<br>{{flagicon|Senegal}} [[Amara Diouf]]
+| {{flagicon|Brazil}} ''[[Talisca]]''
+|-
+| Galatasaray
+| {{flagicon|Brazil}} [[Gabriel Sara]]
+| {{flagicon|Colombia}} [[Davinson Sánchez]]
+| {{flagicon|Gabon}} [[Mario Lemina]]
+| {{flagicon|Germany}} [[Leroy Sané]]
+| {{flagicon|Hungary}} [[Roland Sallai]]
+| {{flagicon|Ivory Coast}} [[Wilfried Singo]]
+| {{flagicon|Nigeria}} [[Victor Osimhen]]
+| {{flagicon|Portugal}} [[Rafael Leão]]
+| {{flagicon|Senegal}} [[Ismail Jakobs]]
+| {{flagicon|Uruguay}} [[Lucas Torreira]]
+|
+|
+| {{flagicon|France}} [[El Chadaille Bitshiabu]]<br>{{flagicon|France}} [[Lesley Ugochukwu]]<br>{{flagicon|Guinea-Bissau}} [[Renato Nhaga]]<br>{{flagicon|Russia}} [[Aleksey Batrakov]]
+| 
+| 
+|-
+| Gaziantep
+| {{flagicon|Curaçao}} [[Juninho Bacuna]]
+| {{flagicon|Curacao}} [[Sontje Hansen]]
+| {{flagicon|Ivory Coast}} [[Abakar Sylla]]
+| {{flagicon|Ivory Coast}} [[Drissa Camara]]
+| {{flagicon|Ivory Coast}} [[Ulrich Meleke]]
+| {{flagicon|Jamaica}} [[Trivante Stewart]]
+| {{flagicon|Poland}} [[Kacper Tobiasz]]
+| {{flagicon|Romania}} [[Alexandru Maxim]]
+| {{flagicon|Romania}} [[Deian Sorescu]]
+| {{flagicon|Spain}} [[Luis Pérez (footballer, born 1995)|Luis Pérez]]
+| {{flagicon|Suriname}} [[Myenty Abena]]
+|
+| {{flagicon|Bosnia and Herzegovina}} [[Enver Kulašin]]<br>{{flagicon|Nigeria}} [[Victor Gidado]]<br>{{flagicon|Poland}} [[Kacper Kozłowski (footballer)|Kacper Kozłowski]]
+| {{flagicon|Gambia}} [[Karamba Gassama]]
+| {{flagicon|Romania}} ''[[Florin Ștefan]]'' 
+|-
+| Gençlerbirliği
+| {{flagicon|Brazil}} [[Thalisson]]
+| {{flagicon|Greece}} [[Dimitrios Goutas]]
+| {{flagicon|Italy}} [[Franco Tongya]]
+| {{flagicon|Mali}} [[Adama Traoré (footballer, born 5 June 1995)|Adama Traoré]]
+| {{flagicon|Mali}} [[Sékou Koïta]]
+| {{flagicon|Nigeria}} [[Peter Etebo]]
+| {{flagicon|Portugal}} [[Pedro Mendes (footballer, born 1999)|Pedro Mendes]]
+| {{flagicon|Portugal}} [[Pedro Pereira (footballer, born 1998)|Pedro Pereira]]
+| {{flagicon|Portugal}} [[Tiago Gouveia]]
+| {{flagicon|Senegal}} [[Cheikh Niasse]]
+| 
+|
+| {{flagicon|Guinea}} [[Ousmane Diabaté (footballer, born 2007)|Ousmane Diabaté]]<br>{{flagicon|Liberia}} [[Prince Martor Jr.]]<br>{{flagicon|Nigeria}} [[Victor Orakpo]]<br>{{flagicon|Portugal}} [[Rafael Luís]]
+| {{flagicon|Portugal}} [[Kévin Rodrigues]]
+| {{flagicon|Mali}} ''[[Moussa Kyabou]]''<br>{{flagicon|Slovenia}} ''[[Žan Žužek]]''
+|-
+| Göztepe
+| {{flagicon|Brazil}} [[Allan Godói]]
+| {{flagicon|Brazil}} [[André Henrique]]
+| {{flagicon|Brazil}} [[Janderson (footballer, born May 1999)|Janderson]]
+| {{flagicon|Brazil}} [[Juan (footballer, born March 2002)|Juan]]
+| {{flagicon|Brazil}} [[Rhaldney]]
+| {{flagicon|Cameroon}} [[Malcom Bokele]]
+| {{flagicon|England}} [[Tino Anjorin]]
+| {{flagicon|Gambia}} [[Noah Sonko Sundberg]]
+| {{flagicon|Georgia}} [[Luka Gugeshashvili]]
+| {{flagicon|Switzerland}} [[Alexis Antunes]]
+| {{flagicon|Tanzania}} [[Novatus Miroshi]]
+|
+| {{flagicon|England}} [[Alex Matos]]<br>{{flagicon|Ireland}} [[Sinclair Armstrong]]<br>{{flagicon|United Arab Emirates}} [[Richard Akonnor]]
+| {{flagicon|Jordan}} [[Ibrahim Sabra]]
+| {{flagicon|Tunisia}} ''[[Amin Cherni]]''
+|-
+| Kasımpaşa
+| {{flagicon|Bosnia and Herzegovina}} [[Haris Hajradinović]]
+| {{flagicon|Brazil}} [[Cláudio Winck]]
+| {{flagicon|France}} [[Kévin Mouanga]]
+| {{flagicon|Ghana}} [[Jesurun Rak-Sakyi]]
+| {{flagicon|Greece}} [[Andreas Gianniotis]]
+| {{flagicon|Iceland}} [[Andri Baldursson]] 
+| {{flagicon|Mali}} [[Fousseni Diabaté]]
+| {{flagicon|Poland}} [[Adrian Benedyczak]]
+| {{flagicon|Romania}} [[Matei Ilie]]
+| {{flagicon|Tunisia}} [[Mortadha Ben Ouanes]]
+|
+|
+| {{flagicon|Cape Verde}} [[Elson Mendes]]<br>{{flagicon|Denmark}} [[Jakob Jessen]]<br>{{flagicon|Sweden}} [[Marcus Rafferty]]<br>{{flagicon|Tunisia}} [[Adem Arous]]
+| {{flagicon|Mali}} [[Thiemoko Diarra]]<br>{{flagicon|Netherlands}} [[Godfried Frimpong]]
+| 
+|-
+| Kocaelispor
+| {{flagicon|Angola}} [[Show (footballer)|Show]]
+| {{flagicon|Croatia}} [[Bruno Petković]]
+| {{flagicon|Croatia}} [[Matej Maglica]]
+| {{flagicon|France}} [[Florian Ayé]]
+| {{flagicon|Germany}} [[Makana Baku]]
+| {{flagicon|Ghana}} [[Dan Agyei]]
+| {{flagicon|Honduras}} [[Rigoberto Rivas]]
+| {{flagicon|Mali}} [[Massadio Haïdara]]
+| {{flagicon|Serbia}} [[Aleksandar Jovanović (footballer, born December 1992)|Aleksandar Jovanović]]
+| {{flagicon|Suriname}} [[Anfernee Dijksteel]]
+|
+|
+| {{flagicon|France}} [[Tanguy Zoukrou]]<br>{{flagicon|Norway}} [[Tobias Gulliksen]]<br>{{flagicon|Portugal}} [[Gonçalo Sousa]]<br>{{flagicon|Spain}} [[Mahamadou Susoho]]
+| 
+|
+|-
+| Konyaspor
+| {{flagicon|Congo}} [[Yhoan Andzouana]]
+| {{flagicon|DR Congo}} [[Arthur Masuaku]]
+| {{flagicon|DR Congo}} [[Jackson Muleka]]
+| {{flagicon|Egypt}} [[Mostafa Mohamed (footballer)|Mostafa Mohamed]]
+| {{flagicon|France}} [[Jean-Luc Dompé]]
+| {{flagicon|Gambia}} [[Ebrima Colley]]
+| {{flagicon|Nigeria}} [[Chidozie Awaziem]]
+| {{flagicon|North Macedonia}} [[Enis Bardhi]]
+| {{flagicon|Portugal}} [[Diogo Gonçalves]]
+| {{flagicon|Serbia}} [[Marko Jevtović (footballer)|Marko Jevtović]]
+|
+|
+| {{flagicon|Brazil}} [[Da Mata]]<br>{{flagicon|Hungary}} [[Rajmund Tóth]]
+| 
+| {{flagicon|Slovenia}} ''[[Blaž Kramer]]'' 
+|-
+| Samsunspor
+| {{flagicon|France}} [[Tanguy Coulibaly]]
+| {{flagicon|Guinea}} [[Mohamed Bayo]]
+| {{flagicon|Iceland}} [[Logi Tómasson]]
+| {{flagicon|Ivory Coast}} [[Jaurès Assoumou]]
+| {{flagicon|Portugal}} [[Afonso Sousa]]
+| {{flagicon|Scotland}} [[Elliot Watt]]
+| {{flagicon|Serbia}} [[Strahinja Eraković]]
+| {{flagicon|Sweden}} [[Joe Mendes]]
+|
+|
+|
+|
+| {{flagicon|Denmark}} [[Oskar Øhlenschlæger]]<br>{{flagicon|Gambia}} [[Saikuba Jarju]]<br>{{flagicon|Italy}} [[Gabriele Guarino]]<br>{{flagicon|Mali}} [[Antoine Sekongo]]<br>{{flagicon|Poland}} [[Igor Drapiński]]
+|
+| {{flagicon|Chad}} ''[[Marius Mouandilmadji]]''<br>{{flagicon|Congo}} ''[[Antoine Makoumbou]]''<br>{{flagicon|Croatia}} ''[[Toni Borevković]]''<br>{{flagicon|Ivory Coast}} ''[[Ali Badra Diabaté]]''
+|-
+| Trabzonspor
+| {{flagicon|Albania}} [[Ernest Muçi]]
+| {{flagicon|Brazil}} [[Fabinho (footballer, born 1993)|Fabinho]]
+| {{flagicon|Cameroon}} [[André Onana]]
+| {{flagicon|Cape Verde}} [[Wagner Pina]]<ref name="u23" />
+| {{flagicon|Cape Verde}} [[Sidny Lopes Cabral]]
+| {{flagicon|Egypt}} [[Mohamed Salah]]
+| {{flagicon|France}} [[Tim Jabol-Folcarelli]]
+| {{flagicon|Montenegro}} [[Stefan Savić]]
+| {{flagicon|Nigeria}} [[Paul Onuachu]]
+| {{flagicon|Ukraine}} [[Arseniy Batahov]]
+| {{flagicon|Ukraine}} [[Ruslan Malinovskyi]]
+|
+| {{flagicon|Guinea-Bissau}} [[Franculino Djú]]<br>{{flagicon|Nigeria}} [[Chibuike Nwaiwu]]<br>{{flagicon|Portugal}} [[Noah Saviolo]]
+| {{flagicon|France}} [[Batista Mendy]]<br>{{flagicon|Morocco}} [[Benjamin Bouchouari]]
+|
+|-
+|}
+
+== League table ==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|section=table
+|source=[http://www.tff.org/default.aspx?pageID=198 Süper Lig]
+|result1=CLLS |result2=CL3Q |result3=EL2Q |result4=ECL2Q |result16=REL |result17=REL |result18=REL
+
+<!--Update team positions here-->
+|team_order = GAL, TRA, BEŞ, AME, FEN, BAŞ, KAS, KOC, RİZ, GÖZ, ÇOR, GEN, ERZ, ALA, KON, SAM, GAZ, EYÜ
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|update=30 November 2026
+
+|win_ALA=3|draw_ALA=3 |loss_ALA=7 |gf_ALA=11 |ga_ALA=22 <!-- Alanyaspor -->
+|win_AME=8|draw_AME=2 |loss_AME=3 |gf_AME=30 |ga_AME=18 <!-- Amedspor -->
+|win_BAŞ=7|draw_BAŞ=2 |loss_BAŞ=4 |gf_BAŞ=28 |ga_BAŞ=20 <!-- Başakşehir -->
+|win_BEŞ=8|draw_BEŞ=2 |loss_BEŞ=3 |gf_BEŞ=28 |ga_BEŞ=15 <!-- Beşiktaş -->
+|win_ÇOR=5|draw_ÇOR=1 |loss_ÇOR=7 |gf_ÇOR=23 |ga_ÇOR=26 <!-- Çorum -->
+|win_ERZ=4|draw_ERZ=2 |loss_ERZ=7 |gf_ERZ=10 |ga_ERZ=21 <!-- Erzurumspor -->
+|win_EYÜ=1|draw_EYÜ=0 |loss_EYÜ=12|gf_EYÜ=4 |ga_EYÜ=36<!-- Eyüpspor -->
+|win_FEN=7|draw_FEN=2 |loss_FEN=4 |gf_FEN=34|ga_FEN=12 <!-- Fenerbahçe -->
+|win_GAL=10|draw_GAL=2 |loss_GAL=1 |gf_GAL=30|ga_GAL=17 <!-- Galatasaray -->
+|win_GAZ=2|draw_GAZ=2 |loss_GAZ=9 |gf_GAZ=10|ga_GAZ=22 <!-- Gaziantep -->
+|win_GEN=4|draw_GEN=2 |loss_GEN=7 |gf_GEN=14|ga_GEN=24 <!-- Gençlerbirliği -->
+|win_GÖZ=5|draw_GÖZ=3 |loss_GÖZ=5 |gf_GÖZ=23|ga_GÖZ=20<!-- Göztepe -->
+|win_KAS=6|draw_KAS=5 |loss_KAS=2 |gf_KAS=21|ga_KAS=15 <!-- Kasımpaşa -->
+|win_KOC=7|draw_KOC=2 |loss_KOC=4 |gf_KOC=16|ga_KOC=11 <!-- Kocaelispor -->
+|win_KON=3|draw_KON=2 |loss_KON=8 |gf_KON=10|ga_KON=19 <!-- Konyaspor -->
+|win_RİZ=6|draw_RİZ=2 |loss_RİZ=5 |gf_RİZ=18|ga_RİZ=18<!-- Rizespor -->
+|win_SAM=3|draw_SAM=1 |loss_SAM=9 |gf_SAM=15 |ga_SAM=29 <!-- Samsunspor -->
+|win_TRA=10|draw_TRA=1 |loss_TRA=2 |gf_TRA=28 |ga_TRA=8 <!-- Trabzonspor -->
+
+<!--Team definitions (wikilinks in table)-->
+| name_ALA = [[Alanyaspor]]
+| name_AME = [[Amedspor]]
+| name_BAŞ = [[İstanbul Başakşehir F.K.|Başakşehir]]
+| name_BEŞ = [[Beşiktaş J.K.|Beşiktaş]]
+| name_ÇOR = [[Çorum F.K.|Çorum]]
+| name_ERZ = [[Erzurumspor F.K.|Erzurumspor]]
+| name_EYÜ = [[Eyüpspor]]
+| name_FEN = [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+| name_GAL = [[Galatasaray S.K. (football)|Galatasaray]]
+| name_GAZ = [[Gaziantep F.K.|Gaziantep]]
+| name_GEN = [[Gençlerbirliği]]
+| name_GÖZ=  [[Göztepe S.K.|Göztepe]]
+| name_KAS = [[Kasımpaşa S.K.|Kasımpaşa]]
+| name_KOC = [[Kocaelispor]]
+| name_KON = [[Konyaspor]]
+| name_RİZ=  [[Çaykur Rizespor|Rizespor]]
+| name_SAM = [[Samsunspor]]
+| name_TRA = [[Trabzonspor]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head goals scored; 5) Goal difference; 6) Goals scored; 7) Play-off.<br />(Note: Head-to-head record is used only after all the matches between the teams in question have been played)<ref>{{#invoke:cite|web|url=https://www.tff.org/Resources/TFF/Documents/TALIMATLAR/Futbol-Musabaka-Talimati.pdf|title=Türkıye Futbol Federasyonu Futbol Müsabaka Talımati: Madde 9 – Puan Usulü Ve Averaj | trans-title=Turkish Football Federation Football Competition Instruction : Article 9 – Score Procedure and Average | publisher=tff.org|language=tr|access-date=30 January 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLLS=green1   |text_CLLS=Qualification for the [[2027–28 UEFA Champions League#League and knockout phases|Champions League league phase]]
+|col_CL3Q=green2 |text_CL3Q= Qualification for the [[2027–28 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+<!--|col_ELPO=blue1 |text_ELPO= Qualification for the [[2027–28 UEFA Europa League#Play-off round|Europa League play-off round]]-->
+|col_EL2Q=blue2 |text_EL2Q= Qualification for the [[2027–28 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_ECL2Q=yellow1 |text_ECL2Q={{nowrap|Qualification for the [[2027–28 UEFA Conference League#Second qualifying round|Conference League second qualifying round]]}}
+|col_REL=red1 |text_REL={{nowrap|Relegation to [[2027–28 TFF 1. Lig|TFF 1. Lig]]}}
+}}
+
+</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+| source        = [https://www.tff.org/default.aspx?pageID=198 Turkish Football Federation] {{in lang|tr}}
+| update        = 30 November 2026
+| a_note        = yes
+| matches_style = FBR
+|team1=ALA |team2=AME |team3=BAŞ |team4=BEŞ |team5=ÇOR |team6=ERZ |team7=EYÜ |team8=FEN |team9=GAL |team10=GAZ |team11=GEN |team12=GÖZ |team13=KAS |team14=KOC |team15=KON |team16=RİZ |team17=SAM |team18=TRA
+
+| name_ALA = [[Alanyaspor]]
+| name_AME = [[Amed S.F.K.|Amedspor]]
+| name_BAŞ = [[İstanbul Başakşehir F.K.|Başakşehir]]
+| name_BEŞ = [[Beşiktaş J.K.|Beşiktaş]]
+| name_ÇOR = [[Çorum F.K.|Çorum]]
+| name_ERZ = [[Erzurumspor F.K.|Erzurumspor]]
+| name_EYÜ = [[Eyüpspor]]
+| name_FEN = [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+| name_GAL = [[Galatasaray S.K. (football)|Galatasaray]]
+| name_GAZ = [[Gaziantep F.K.|Gaziantep]]
+| name_GEN = [[Gençlerbirliği]]
+| name_GÖZ=  [[Göztepe S.K.|Göztepe]]
+| name_KAS = [[Kasımpaşa S.K.|Kasımpaşa]]
+| name_KOC = [[Kocaelispor]]
+| name_KON = [[Konyaspor]]
+| name_RİZ=  [[Çaykur Rizespor|Rizespor]]
+| name_SAM = [[Samsunspor]]
+| name_TRA = [[Trabzonspor]]
+
+| match_ALA_AME =
+| match_ALA_BAŞ =
+| match_ALA_BEŞ = 1–0
+| match_ALA_ÇOR =
+| match_ALA_ERZ = 0–0
+| match_ALA_EYÜ =
+| match_ALA_FEN =
+| match_ALA_GAL =
+| match_ALA_GAZ =
+| match_ALA_GEN =
+| match_ALA_GÖZ = 2–2
+| match_ALA_KAS =
+| match_ALA_KOC = 1–2
+| match_ALA_KON = 1–2
+| match_ALA_RİZ =
+| match_ALA_SAM = 
+| match_ALA_TRA = 0–2
+
+| match_AME_ALA =
+| match_AME_BAŞ = 5–0
+| match_AME_BEŞ = 3–2
+| match_AME_ÇOR =
+| match_AME_ERZ = 3–0
+| match_AME_EYÜ = 5−1
+| match_AME_FEN =
+| match_AME_GAL =
+| match_AME_GAZ =
+| match_AME_GEN =
+| match_AME_GÖZ =
+| match_AME_KAS =
+| match_AME_KOC =
+| match_AME_KON = 1–0
+| match_AME_RİZ = 0–2
+| match_AME_SAM = 
+| match_AME_TRA = 2–1
+
+| match_BAŞ_ALA =
+| match_BAŞ_AME =
+| match_BAŞ_BEŞ =
+| match_BAŞ_ÇOR = 4–2
+| match_BAŞ_ERZ =
+| match_BAŞ_EYÜ =
+| match_BAŞ_FEN =
+| match_BAŞ_GAL = 2–3
+| match_BAŞ_GAZ = 2–1
+| match_BAŞ_GEN = 4–0
+| match_BAŞ_GÖZ =
+| match_BAŞ_KAS = 1–1
+| match_BAŞ_KOC = 2–0
+| match_BAŞ_KON =
+| match_BAŞ_RİZ =
+| match_BAŞ_SAM = 5−2 
+| match_BAŞ_TRA =
+
+| match_BEŞ_ALA =
+| match_BEŞ_AME =
+| match_BEŞ_BAŞ = 2–0
+| match_BEŞ_ÇOR = 6-2
+| match_BEŞ_ERZ = 3–0
+| match_BEŞ_EYÜ = 1–0
+| match_BEŞ_FEN =
+| match_BEŞ_GAL = 1–1
+| match_BEŞ_GAZ =
+| match_BEŞ_GEN = 3–0
+| match_BEŞ_GÖZ =
+| match_BEŞ_KAS =
+| match_BEŞ_KOC = 2–1
+| match_BEŞ_KON =
+| match_BEŞ_RİZ =
+| match_BEŞ_SAM = 
+| match_BEŞ_TRA =
+
+| match_ÇOR_ALA = 1–2
+| match_ÇOR_AME =
+| match_ÇOR_BAŞ =
+| match_ÇOR_BEŞ =
+| match_ÇOR_ERZ =
+| match_ÇOR_EYÜ = 3–0
+| match_ÇOR_FEN = 0–5
+| match_ÇOR_GAL =
+| match_ÇOR_GAZ =
+| match_ÇOR_GEN =
+| match_ÇOR_GÖZ =
+| match_ÇOR_KAS = 0–1
+| match_ÇOR_KOC = 0–1
+| match_ÇOR_KON =
+| match_ÇOR_RİZ =
+| match_ÇOR_SAM = 
+| match_ÇOR_TRA =
+
+| match_ERZ_ALA =
+| match_ERZ_AME =
+| match_ERZ_BAŞ =
+| match_ERZ_BEŞ =
+| match_ERZ_ÇOR = 1−3
+| match_ERZ_EYÜ = 2–0
+| match_ERZ_FEN =
+| match_ERZ_GAL = 0–4
+| match_ERZ_GAZ =
+| match_ERZ_GEN =
+| match_ERZ_GÖZ = 0–1
+| match_ERZ_KAS =
+| match_ERZ_KOC =
+| match_ERZ_KON = 1–0
+| match_ERZ_RİZ =
+| match_ERZ_SAM = 1–0 
+| match_ERZ_TRA =
+
+|match_EYÜ_ALA = 2–1
+|match_EYÜ_AME =
+|match_EYÜ_BAŞ = 1–5
+|match_EYÜ_BEŞ =
+|match_EYÜ_ÇOR =
+|match_EYÜ_ERZ =
+|match_EYÜ_FEN =
+|match_EYÜ_GAL =
+|match_EYÜ_GAZ = 0–1
+|match_EYÜ_GEN =
+|match_EYÜ_GÖZ = 0–4
+|match_EYÜ_KAS = 0–1
+|match_EYÜ_KOC = 0−2
+|match_EYÜ_KON =
+|match_EYÜ_RİZ = 0–2
+|match_EYÜ_SAM =
+|match_EYÜ_TRA =
+
+| match_FEN_ALA = 3–0
+| match_FEN_AME =
+| match_FEN_BAŞ =
+| match_FEN_BEŞ = [[Beşiktaş–Fenerbahçe rivalry (football)|1–2]]
+| match_FEN_ÇOR =
+| match_FEN_EYÜ = 8–0
+| match_FEN_ERZ = 3–0
+| match_FEN_GAL =
+| match_FEN_GAZ =
+| match_FEN_GEN =
+| match_FEN_GÖZ = 1−2
+| match_FEN_KAS =
+| match_FEN_KOC =
+| match_FEN_KON = 4–2
+| match_FEN_RİZ =
+| match_FEN_SAM = 
+| match_FEN_TRA =
+
+| match_GAL_ALA =
+| match_GAL_AME = 4−3
+| match_GAL_BAŞ =
+| match_GAL_BEŞ =
+| match_GAL_ÇOR = 2–2
+| match_GAL_EYÜ =
+| match_GAL_ERZ =
+| match_GAL_FEN = 2–1 
+| match_GAL_GAZ =
+| match_GAL_GEN =
+| match_GAL_GÖZ = 3–2
+| match_GAL_KAS = 3–1
+| match_GAL_KOC = 1–0
+| match_GAL_KON =
+| match_GAL_RİZ =
+| match_GAL_SAM = 2–1 
+| match_GAL_TRA =
+
+| match_GAZ_ALA = 1–1
+| match_GAZ_AME = 1–2
+| match_GAZ_BAŞ =
+| match_GAZ_BEŞ =
+| match_GAZ_ÇOR = 0–3
+| match_GAZ_EYÜ =
+| match_GAZ_ERZ = 1–3
+| match_GAZ_FEN = 0−0
+| match_GAZ_GAL =
+| match_GAZ_GEN =
+| match_GAZ_GÖZ =
+| match_GAZ_KAS = 0−2
+| match_GAZ_KOC =
+| match_GAZ_KON =
+| match_GAZ_RİZ = 1–2
+| match_GAZ_SAM = 
+| match_GAZ_TRA =
+
+| match_GEN_ALA = 5−0
+| match_GEN_AME = 2–2
+| match_GEN_BAŞ =
+| match_GEN_BEŞ =
+| match_GEN_ÇOR =
+| match_GEN_EYÜ =
+| match_GEN_ERZ = 1–1
+| match_GEN_FEN = 2–1
+| match_GEN_GAL = 0–1
+| match_GEN_GAZ = 1–0
+| match_GEN_GÖZ =
+| match_GEN_KAS = 1–2
+| match_GEN_KOC =
+| match_GEN_KON =
+| match_GEN_RİZ =
+| match_GEN_SAM = 
+| match_GEN_TRA =
+
+| match_GÖZ_ALA =
+| match_GÖZ_AME =
+| match_GÖZ_BAŞ = 1−2
+| match_GÖZ_BEŞ =
+| match_GÖZ_ÇOR = 2–0
+| match_GÖZ_EYÜ =
+| match_GÖZ_ERZ =
+| match_GÖZ_FEN =
+| match_GÖZ_GAL =
+| match_GÖZ_GAZ = 2–4
+| match_GÖZ_GEN = 0–1
+| match_GÖZ_KAS =
+| match_GÖZ_KOC =
+| match_GÖZ_KON =
+| match_GÖZ_RİZ = 2–2
+| match_GÖZ_SAM = 
+| match_GÖZ_TRA = 0–1
+
+| match_KAS_ALA = 2–1
+| match_KAS_AME = 2–2
+| match_KAS_BAŞ =
+| match_KAS_BEŞ = 2−2
+| match_KAS_ÇOR =
+| match_KAS_EYÜ =
+| match_KAS_ERZ =
+| match_KAS_FEN =
+| match_KAS_GAL =
+| match_KAS_GAZ =
+| match_KAS_GEN =
+| match_KAS_GÖZ =
+| match_KAS_KOC =
+| match_KAS_KON = 0–0
+| match_KAS_RİZ =
+| match_KAS_SAM = 4–1 
+| match_KAS_TRA = 1–1
+
+| match_KOC_ALA =
+| match_KOC_AME = 2–0
+| match_KOC_BAŞ =
+| match_KOC_BEŞ =
+| match_KOC_ÇOR =
+| match_KOC_EYÜ =
+| match_KOC_ERZ =
+| match_KOC_FEN = 2–2
+| match_KOC_GAL =
+| match_KOC_GAZ = 2–0
+| match_KOC_GEN =
+| match_KOC_GÖZ = 1–2
+| match_KOC_KAS =
+| match_KOC_KON =
+| match_KOC_RİZ = 0−0
+| match_KOC_SAM = 1–0
+| match_KOC_TRA =
+
+| match_KON_ALA =
+| match_KON_AME =
+| match_KON_BAŞ = 0–0
+| match_KON_BEŞ = 2–4
+| match_KON_ÇOR =
+| match_KON_EYÜ =
+| match_KON_ERZ =
+| match_KON_FEN =
+| match_KON_GAL = 0−4
+| match_KON_GAZ =  
+| match_KON_GEN = 2–0
+| match_KON_GÖZ =
+| match_KON_KAS =
+| match_KON_KOC = 1–2
+| match_KON_RİZ = 0–1
+| match_KON_SAM = 
+| match_KON_TRA = 1–0
+
+| match_RİZ_ALA = 0–1
+| match_RİZ_AME =
+| match_RİZ_BAŞ =
+| match_RİZ_BEŞ =
+| match_RİZ_ÇOR =
+| match_RİZ_EYÜ =
+| match_RİZ_ERZ = 2–1
+| match_RİZ_FEN = 0–3
+| match_RİZ_GAL =
+| match_RİZ_GAZ =
+| match_RİZ_GEN =
+| match_RİZ_GÖZ =
+| match_RİZ_KAS = 3–2
+| match_RİZ_KOC =
+| match_RİZ_KON =
+| match_RİZ_SAM = 0–2
+| match_RİZ_TRA = 3–4
+
+| match_SAM_ALA =
+| match_SAM_AME = 1–2
+| match_SAM_BAŞ =
+| match_SAM_BEŞ =
+| match_SAM_ÇOR = 1–5
+| match_SAM_EYÜ =
+| match_SAM_ERZ =
+| match_SAM_FEN = 0–2
+| match_SAM_GAL =
+| match_SAM_GAZ =
+| match_SAM_GEN = 3–1
+| match_SAM_GÖZ = 3–3
+| match_SAM_KAS =
+| match_SAM_KOC =
+| match_SAM_KON = 1−0
+| match_SAM_RİZ = 
+| match_SAM_TRA = 0–3
+
+| match_TRA_ALA =
+| match_TRA_AME =
+| match_TRA_BAŞ = 2–1
+| match_TRA_BEŞ = 2–0
+| match_TRA_ÇOR =
+| match_TRA_EYÜ = 1–0
+| match_TRA_ERZ =
+| match_TRA_FEN =
+| match_TRA_GAL = 4–0
+| match_TRA_GAZ = 2−0
+| match_TRA_GEN = 5–0
+| match_TRA_GÖZ =
+| match_TRA_KAS =
+| match_TRA_KOC =
+| match_TRA_KON =
+| match_TRA_RİZ = 
+| match_TRA_SAM =
+}}
+
+== Number of teams by geographical region ==
+{| class="wikitable" style="text-align:center"
+|-
+! Number
+! [[Geographical regions of Turkey|Region]]
+! Team(s)
+|-
+|rowspan="1"|7
+|align="left"|[[Marmara Region|Marmara]]||[[İstanbul Başakşehir F.K.|Başakşehir]], [[Beşiktaş J.K.|Beşiktaş]], [[Eyüpspor]], [[Fenerbahçe S.K. (football)|Fenerbahçe]], [[Galatasaray S.K. (football)|Galatasaray]], [[Kasımpaşa S.K.|Kasımpaşa]] and  [[Kocaelispor]]
+|-
+|rowspan="1"|4
+|align="left"|[[Black Sea Region|Black Sea]]||[[Çorum F.K.|Çorum]], [[Çaykur Rizespor|Rizespor]], [[Samsunspor]] and [[Trabzonspor]]
+|-
+|rowspan="2"|2
+|align="left"|[[Central Anatolia Region|Central Anatolia]]||[[Gençlerbirliği]] and [[Konyaspor]]
+|-
+|align="left"|[[Southeastern Anatolia Region|Southeastern Anatolia]]||[[Amed S.F.K.|Amedspor]] and [[Gaziantep F.K.|Gaziantep]]
+|-
+|rowspan="3"|1
+|align="left"|[[Aegean Region|Aegean]]||[[Göztepe S.K.|Göztepe]]  
+|-
+|align="left"|[[Eastern Anatolia Region|Eastern Anatolia]]||[[Erzurumspor F.K.|Erzurumspor]]     
+|-
+|align="left"|[[Mediterranean Region, Turkey|Mediterranean]]||[[Alanyaspor]]
+|}
+
+== Statistics ==
+===Top scorers ===
+Updated at 29 November 2026
+{| class="wikitable" style="text-align:center;"
+|-
+! Rank !! Player !! Club(s) !! Goals<ref>{{#invoke:cite|web|title=Trendyol Süper Lig Gol Krallığı|url=https://www.fotmob.com/tr/leagues/71/stats/season/27244/players/goals|language=tr}}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|NGR}} [[Gift Orban]]
+|align="left"|Amedspor
+|12
+|-
+|2
+|align="left"|{{#invoke:flag|icon|SRB}} [[Dušan Vlahović]]
+|align="left"|Beşiktaş
+|11
+|-
+|rowspan="4"|3
+|align="left"|{{#invoke:flag|icon|POL}} [[Adrian Benedyczak]]
+|align="left"|Kasımpaşa
+|rowspan="4"|9
+|-
+|align="left"|{{#invoke:flag|icon|NGA}} [[Victor Osimhen]]
+|align="left"|Galatasaray
+|-
+|align="left" |{{#invoke:flag|icon|EGY}} [[Mohamed Salah]]
+|align="left" |Trabzonspor
+|-
+|align="left"|{{#invoke:flag|icon|UZB}} [[Eldor Shomurodov]]
+|align="left"|Başakşehir
+|-
+|7
+|align="left"|{{#invoke:flag|icon|ENG}} [[Mason Greenwood]]
+|align="left"|Fenerbahçe
+|8
+|-
+|rowspan="3"|8
+|align="left"|{{#invoke:flag|icon|BRA}} [[Juan (footballer, born March 2002)|Juan]]
+|align="left"|Göztepe
+|rowspan="3"|7
+|-
+|align="left"|{{#invoke:flag|icon|KOS}} [[Vedat Muriqi]]
+|align="left"|Fenerbahçe
+|-
+|align="left"|{{#invoke:flag|icon|VEN}} [[Jesús Ramírez (Venezuelan footballer)|Jesús Ramírez]]
+|align="left"|Çorum
+|}
+
+===Hat-tricks===
+{|class="wikitable sortable"
+|-
+! Date !! Player !! For !! Against !! style="text-align:center"| Result
+|-
+|align=center|31 August 2026
+|{{#invoke:flag|icon|SRB}} [[Dušan Vlahović]]
+|align=center|Beşiktaş
+|align=center|Çorum
+|align=center|6–2 (H)
+|-
+|align=center|13 September 2026
+|{{#invoke:flag|icon|NGR}} [[Gift Orban]]
+|align=center|Amedspor
+|align=center|Başakşehir
+|align=center|5–0 (H)
+|-
+|align=center|19 September 2026
+|{{#invoke:flag|icon|EGY}} [[Mohamed Salah]]
+|align=center|Trabzonspor
+|align=center|Galatasaray
+|align=center|4–0 (H)
+|-
+|align=center|20 September 2026
+|{{#invoke:flag|icon|KOS}} [[Vedat Muriqi]]<sup>4</sup>
+|align=center|Fenerbahçe
+|align=center|Eyüpspor 
+|align=center|8–0 (H)
+|-
+|align=center|12 October 2026
+|{{#invoke:flag|icon|BRA}} [[André Henrique]]
+|align=center|Göztepe
+|align=center|Eyüpspor 
+|align=center|0–4 (A)
+|}
+
+=== Clean sheets ===
+{| class="wikitable" style="text-align:center;"
+|-
+! Rank !! Player !! Club(s) !! Clean <br /> sheets<ref name=":0">{{#invoke:cite|web|title=Clean sheets – Süper Lig 2026/2027|url=https://www.fotmob.com/en-GB/leagues/71/stats/season/42167/players/clean_sheet/super-lig-trophies|website=FotMob|access-date=17 October 2026}}</ref>
+|-
+| 1
+| align="left" | {{#invoke:flag|icon|BRA}} [[Ederson (footballer, born 1993)|Ederson]]
+| align="left" | Fenerbahçe
+| 5
+|-
+| rowspan="3" | 2
+| align="left" | {{#invoke:flag|icon|TUR}} [[Bahadır Han Güngördü]]
+| align="left" | Konyaspor
+| rowspan="3" | 4
+|-
+| align="left" | {{#invoke:flag|icon|CMR}} [[André Onana]]
+| align="left" | Trabzonspor
+|-
+| align="left" | {{#invoke:flag|icon|TUR}} [[Ertuğrul Taşkıran]]
+| align="left" | Alanyaspor
+|-
+| rowspan="6" | 5
+| align="left" | {{#invoke:flag|icon|TUR}} [[Uğurcan Çakır]]
+| align="left" | Galatasaray
+| rowspan="6" | 3
+|-
+| align="left" | {{#invoke:flag|icon|GRE}} [[Andreas Gianniotis]]
+| align="left" | Kasımpaşa
+|-
+| align="left" | {{#invoke:flag|icon|CIV}} [[Alban Lafont]]
+| align="left" | Amedspor
+|-
+| align="left" | {{#invoke:flag|icon|TUR}} [[Serhat Öztaşdelen]]
+| align="left" | Kocaelispor
+|-
+| align="left" | {{#invoke:flag|icon|TUR}} [[Muhammed Şengezer]]
+| align="left" | Başakşehir
+|-
+| align="left" | {{#invoke:flag|icon|BRA}} [[Paulo Victor (footballer, born 1987)|Paulo Victor]]
+| align="left" | Alanyaspor
+|}
+
+== See also ==
+* [[2026–27 TFF 1. Lig]]
+* [[2026–27 Turkish Cup]]
+
+== References ==
+<references />
+
+== External links ==
+<!--{{Commons category}}-->
+*{{Official website|1=http://www.tff.org/default.aspx?pageID=80}} {{in lang|tr|en}}
+
+{{Süper Lig}}
+{{2026–27 in Turkish football}}
+{{2026–27 in European football (UEFA)}}
+
+{{DEFAULTSORT:Super Lig, 2026-27}}
+[[Category:Süper Lig seasons]]
+[[Category:2026–27 in European men's top-tier association football leagues|Turkey]]
+[[Category:Current association football seasons|Turkey]]
+
+[[tr:2026-27 Süper Lig]]
